@@ -31,6 +31,7 @@ const web_team = require('./web_team_routes')
 const log = require('./log_routes')
 const feedback = require('../second_navbar/feedback_routes');
 const research = require('../top_navbar/research_routes');
+const career = require('./career_routes');
 const appraisalform = require('../forms/dept_appraisal.routes')
 
 router.use('', about_us);
@@ -62,6 +63,7 @@ router.use('', web_team);
 router.use('', log);
 router.use('', feedback);
 router.use('', research );
+router.use('', career);
 
 //FORM
 router.use('', appraisalform)

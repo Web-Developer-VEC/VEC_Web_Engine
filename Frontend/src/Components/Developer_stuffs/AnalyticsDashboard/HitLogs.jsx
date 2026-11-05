@@ -85,6 +85,7 @@ const HitLogs = () => {
     "/placeholder.svg": "Placeholder Image",
     "/Banners/Dept_banner/undefined.webp": "Broken Dept Banner",
     // Main Backend APIs
+    "/api/main-backend/career": "Career",
     "/api/main-backend/landing_page_data": "Landing Page",
     "/api/main-backend/library": "Library",
     "/api/main-backend/academics": "Academics",
