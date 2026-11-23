@@ -235,16 +235,46 @@
               "designation": "Associate Professor",
               "unique_id": "VEC-013-03-024",
               "socialmedia_links": {
-               "linkedin": "https://www.linkedin.com/in/suresh-sugumar-b7959274",
-               "googlescholar": "https://scholar.google.com/citations?user=t_iu9IkAAAAJ&hl=en",
-               "researchgate": "https://www.researchgate.net/profile/Suresh-Sugumar-3",
-               "orchidprofile": "https://orcid.org/0000-0002-6462-5806",
-               "publonprofile": "",
-              "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57204060327"
-               },
-               "image_path": "/static/images/profile_photos/013/VEC-013-03-024.webp",
-               "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-03-024.pdf"
+                "linkedin": "https://www.linkedin.com/in/suresh-sugumar-b7959274",
+                "googlescholar": "https://scholar.google.com/citations?user=t_iu9IkAAAAJ&hl=en",
+                "researchgate": "https://www.researchgate.net/profile/Suresh-Sugumar-3",
+                "orchidprofile": "https://orcid.org/0000-0002-6462-5806",
+                "publonprofile": "",
+                "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57204060327"
               },
+              "image_path": "/static/images/profile_photos/013/VEC-013-03-024.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-03-024.pdf"
+            },
+            {
+              "name": "Dr. GEETHA R",
+              "designation": "Associate Professor",
+              "unique_id": "VEC-013-04-004",
+              "socialmedia_links": {
+                "linkedin": "https://www.linkedin.com/in/geetha-rajamani-9ba9972a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+                "googlescholar": "",
+                "researchgate": "https://www.researchgate.net/profile/Geetha-Rajamani",
+                "orchidprofile": "",
+                "publonprofile": "",
+                "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57210626865"
+              },
+              "image_path": "/static/images/profile_photos/013/VEC-013-04-004.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-004.pdf"
+            },
+            {
+              "name": "Dr. DEEPAK KUMAR M",
+              "designation": "Associate Professor",
+              "unique_id": "VEC-013-04-001",
+              "socialmedia_links": {
+                "linkedin": "https://www.linkedin.com/in/deepak-kumar-murugan-a20569a4/",
+                "googlescholar": "https://scholar.google.com/citations?user=qSci3AEAAAAJ&hl=en",
+                "researchgate": "",
+                "orchidprofile": "https://orcid.org/0000-0003-3884-3778",
+                "publonprofile": "",
+                "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56297082000"
+              },
+              "image_path": "/static/images/profile_photos/013/VEC-013-04-001.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-001.pdf"
+            },
               {
               "name": "Dr. KARTHICK M",
               "designation": "Assistant Professor",
@@ -276,36 +306,6 @@
       },
       "image_path": "/static/images/profile_photos/013/VEC-013-04-202.webp",
       "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-202.pdf"
-    },
-    {
-      "name": "Dr. GEETHA R",
-      "designation": "Assistant Professor",
-      "unique_id": "VEC-013-04-004",
-      "socialmedia_links": {
-        "linkedin": "https://www.linkedin.com/in/geetha-rajamani-9ba9972a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        "googlescholar": "",
-        "researchgate": "https://www.researchgate.net/profile/Geetha-Rajamani",
-        "orchidprofile": "",
-        "publonprofile": "",
-        "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57210626865"
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-04-004.webp",
-      "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-004.pdf"
-    },
-    {
-      "name": "Dr. DEEPAK KUMAR M",
-      "designation": "Assistant Professor",
-      "unique_id": "VEC-013-04-001",
-      "socialmedia_links": {
-        "linkedin": "https://www.linkedin.com/in/deepak-kumar-murugan-a20569a4/",
-        "googlescholar": "https://scholar.google.com/citations?user=qSci3AEAAAAJ&hl=en",
-        "researchgate": "",
-        "orchidprofile": "https://orcid.org/0000-0003-3884-3778",
-        "publonprofile": "",
-        "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56297082000"
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-04-001.webp",
-      "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-001.pdf"
     },
     {
       "name": "Mr. KARTHIKEYAN M",

@@ -193,6 +193,20 @@
             },
             "image_path": "/static/images/profile_photos/012/VEC-012-04-707.webp",
             "pdf_path": ""
+          },{
+            "name": "Dr. KUPPULAKSHMI V",
+            "designation": "Associate Professor",
+            "unique_id": "VEC-012-04-071",
+            "socialmedia_links": {
+              "linkedin": "https://www.linkedin.com/in/dr-v-kuppulakshmi-prasath-68697257?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+              "googlescholar": "https://scholar.google.com/citations?hl=en&authuser=1&user=8fqfzNIAAAAJ",
+              "researchgate": "https://www.researchgate.net/profile/Kuppulakshmi-Vadivelu",
+              "orchidprofile": "https://orcid.org/0000-0003-1429-5068",
+              "publonprofile": "https://www.webofscience.com/wos/author/record/AFN-3298-2022",
+              "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57226449495"
+            },
+            "image_path": "/static/images/profile_photos/012/VEC-012-04-071.webp",
+            "pdf_path": "/static/pdfs/faculty_profile/012/VEC-012-04-071.pdf"
           },
           {
             "name": "Dr. GURUSAMY P",
@@ -283,21 +297,6 @@
             },
             "image_path": "/static/images/profile_photos/012/VEC-012-04-051.webp",
             "pdf_path": "/static/pdfs/faculty_profile/012/VEC-012-04-051.pdf"
-          },
-          {
-            "name": "Dr. KUPPULAKSHMI V",
-            "designation": "Associate Professor",
-            "unique_id": "VEC-012-04-071",
-            "socialmedia_links": {
-              "linkedin": "https://www.linkedin.com/in/dr-v-kuppulakshmi-prasath-68697257?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-              "googlescholar": "https://scholar.google.com/citations?hl=en&authuser=1&user=8fqfzNIAAAAJ",
-              "researchgate": "https://www.researchgate.net/profile/Kuppulakshmi-Vadivelu",
-              "orchidprofile": "https://orcid.org/0000-0003-1429-5068",
-              "publonprofile": "https://www.webofscience.com/wos/author/record/AFN-3298-2022",
-              "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57226449495"
-            },
-            "image_path": "/static/images/profile_photos/012/VEC-012-04-071.webp",
-            "pdf_path": "/static/pdfs/faculty_profile/012/VEC-012-04-071.pdf"
           },
           {
             "name": "Dr. ISWARYA M",

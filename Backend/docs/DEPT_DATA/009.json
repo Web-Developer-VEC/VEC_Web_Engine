@@ -261,6 +261,21 @@
             "pdf_path": "/static/pdfs/faculty_profile/009/VEC-009-03-012.pdf"
           },
           {
+            "name": "Dr. VINODHINI R",
+            "designation": "Associate Professor",
+            "unique_id": "VEC-009-04-657",
+            "socialmedia_links": {
+              "linkedin": "https://in.linkedin.com/in/vinodhini-bharath-562398440",
+              "googlescholar": "https://scholar.google.com/citations?user=VTvBGWcAAAAJ&hl=en",
+              "researchgate": "https://www.researchgate.net/profile/Vinodhini-Rajasekaran",
+              "orchidprofile": "https://orcid.org/0000-0001-5675-0415",
+              "publonprofile": "",
+              "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57217918977"
+            },
+            "image_path": "/static/images/profile_photos/009/VEC-009-04-657.webp",
+            "pdf_path": "/static/pdfs/faculty_profile/009/VEC-009-04-657.pdf"
+          },
+          {
             "name": "Dr. LAVANYA K",
             "designation": "Assistant Professor",
             "unique_id": "VEC-009-04-029",
@@ -529,21 +544,6 @@
             },
             "image_path": "/static/images/profile_photos/009/VEC-009-04-653.webp",
             "pdf_path": "/static/pdfs/faculty_profile/009/VEC-009-04-653.pdf"
-          },
-          {
-            "name": "Dr. VINODHINI R",
-            "designation": "Assistant Professor",
-            "unique_id": "VEC-009-04-657",
-            "socialmedia_links": {
-              "linkedin": "https://in.linkedin.com/in/vinodhini-bharath-562398440",
-              "googlescholar": "https://scholar.google.com/citations?user=VTvBGWcAAAAJ&hl=en",
-              "researchgate": "https://www.researchgate.net/profile/Vinodhini-Rajasekaran",
-              "orchidprofile": "https://orcid.org/0000-0001-5675-0415",
-              "publonprofile": "",
-              "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57217918977"
-            },
-            "image_path": "/static/images/profile_photos/009/VEC-009-04-657.webp",
-            "pdf_path": "/static/pdfs/faculty_profile/009/VEC-009-04-657.pdf"
           },
           {
             "name": "Mrs. RAMYA T",

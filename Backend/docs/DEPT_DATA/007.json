@@ -219,6 +219,20 @@
               },
               "image_path": "/static/images/profile_photos/007/VEC-007-02-165.webp",
               "pdf_path": "/static/pdfs/faculty_profile/007/VEC-007-02-165.pdf"
+            },{
+              "name": "Dr. RAGHURAMAN S",
+              "designation": "Associate Professor",
+              "unique_id": "VEC-007-04-109",
+              "socialmedia_links": {
+                "linkedin": "https://www.linkedin.com/in/raghu-raman-sivalingam-930020125/",
+                "googlescholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=raghuraman+sivalingam&oq=ra",
+                "researchgate": "https://www.researchgate.net/profile/Raghuraman-Sivalingam",
+                "orchidprofile": "https://orcid.org/0000-0001-6140-8913",
+                "publonprofile": "https://www.webofscience.com/wos/author/record/1114935",
+                "scopus": "https://www.scopus.com/results/authorNamesList.uri?..."
+              },
+              "image_path": "/static/images/profile_photos/007/VEC-007-04-109.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/007/VEC-007-04-109.pdf"
             },
             {
               "name": "Dr. GEETHA R",
@@ -234,21 +248,6 @@
               },
               "image_path": "/static/images/profile_photos/007/VEC-007-04-185.webp",
               "pdf_path": "/static/pdfs/faculty_profile/007/VEC-007-04-185.pdf"
-            },
-            {
-              "name": "Dr. RAGHURAMAN S",
-              "designation": "Associate Professor",
-              "unique_id": "VEC-007-04-109",
-              "socialmedia_links": {
-                "linkedin": "https://www.linkedin.com/in/raghu-raman-sivalingam-930020125/",
-                "googlescholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=raghuraman+sivalingam&oq=ra",
-                "researchgate": "https://www.researchgate.net/profile/Raghuraman-Sivalingam",
-                "orchidprofile": "https://orcid.org/0000-0001-6140-8913",
-                "publonprofile": "https://www.webofscience.com/wos/author/record/1114935",
-                "scopus": "https://www.scopus.com/results/authorNamesList.uri?..."
-              },
-              "image_path": "/static/images/profile_photos/007/VEC-007-04-109.webp",
-              "pdf_path": "/static/pdfs/faculty_profile/007/VEC-007-04-109.pdf"
             },
             {
               "name": "Mrs. SELVE V",
