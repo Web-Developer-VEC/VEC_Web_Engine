@@ -184,24 +184,34 @@
     "type": "announcements",
     "data": [
       {
-        "unique_id": "announcement_10",
-        "announcement_name": "Circular - Exam Fee_I Year B.E._B.Tech._2026-2030 batch",
+        "unique_id": "announcement_16",
+        "announcement_name": "Exam Timetable_SEE Nov. 2026_I year (I Sem.(R) & II Sem.(Arr.)) B.E./B.Tech./M.E.(CSE)/MBA",
+        "pdf_path": "/static/pdfs/announcements/Exam Time Table (I Sem. (Reg.) & II Sem.(Arr))_UG & PG_SEE Nov. 2026.pdf",
+        "date": "2026-11-24",
+        "status": "active"
+      },
+      {
+        "unique_id": "announcement_13",
+        "announcement_name": "Circular - Exam Fee_I Year B.E._B.Tech. _2026-2030 batch",
         "pdf_path": "/static/pdfs/announcements/Exam Fee_I Year B.E._B.Tech._2026-2030 batch.pdf",
         "date": "2026-11-24",
         "status": "active"
-      },{
-        "unique_id": "announcement_10",
+      },
+      {
+        "unique_id": "announcement_14",
         "announcement_name": "Circular - Exam Fee_I Sem. MBA_SEE Nov. 2026",
         "pdf_path": "/static/pdfs/announcements/Exam Fee_I Sem. MBA_SEE Nov. 2026.pdf",
         "date": "2026-11-24",
         "status": "active"
-      },{
-        "unique_id": "announcement_10",
+      },
+      {
+        "unique_id": "announcement_15",
         "announcement_name": "Circular - Exam Fee_I Sem. M.E.(CSE)_SEE Nov. 2026",
         "pdf_path": "/static/pdfs/announcements/Exam Fee_I Sem. M.E.(CSE)_SEE Nov. 2026.pdf",
         "date": "2026-11-24",
         "status": "active"
-      },{
+      },
+      {
         "unique_id": "announcement_10",
         "announcement_name": "Exam Time Table_SEE Nov. 2026_MBA_2025-2027 batch",
         "pdf_path": "/static/pdfs/announcements/Exam Time Table_SEE Nov. 2026_MBA_2025-2027 batch.pdf",
