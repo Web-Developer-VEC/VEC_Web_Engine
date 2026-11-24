@@ -185,6 +185,24 @@
     "data": [
       {
         "unique_id": "announcement_10",
+        "announcement_name": "Circular - Exam Fee_I Year B.E._B.Tech._2026-2030 batch",
+        "pdf_path": "/static/pdfs/announcements/Exam Fee_I Year B.E._B.Tech._2026-2030 batch.pdf",
+        "date": "2026-11-24",
+        "status": "active"
+      },{
+        "unique_id": "announcement_10",
+        "announcement_name": "Circular - Exam Fee_I Sem. MBA_SEE Nov. 2026",
+        "pdf_path": "/static/pdfs/announcements/Exam Fee_I Sem. MBA_SEE Nov. 2026.pdf",
+        "date": "2026-11-24",
+        "status": "active"
+      },{
+        "unique_id": "announcement_10",
+        "announcement_name": "Circular - Exam Fee_I Sem. M.E.(CSE)_SEE Nov. 2026",
+        "pdf_path": "/static/pdfs/announcements/Exam Fee_I Sem. M.E.(CSE)_SEE Nov. 2026.pdf",
+        "date": "2026-11-24",
+        "status": "active"
+      },{
+        "unique_id": "announcement_10",
         "announcement_name": "Exam Time Table_SEE Nov. 2026_MBA_2025-2027 batch",
         "pdf_path": "/static/pdfs/announcements/Exam Time Table_SEE Nov. 2026_MBA_2025-2027 batch.pdf",
         "date": "2026-10-21",
