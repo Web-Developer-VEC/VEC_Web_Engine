@@ -1,0 +1,25 @@
+[
+  {
+    "type": "careers",
+    "data": [
+      {
+        "category": "teaching",
+        "title": "Assistant Professor - Computer Science and Engineering (CSE)",
+        "pdf_path": "/static/pdfs/careers/VEC Ad CSE-OCT.pdf",
+        "email": "vec.hr@velammal.edu.in"
+      },
+      {
+        "category": "teaching",
+        "title": "Professor / Associate Professor – English",
+        "pdf_path": "/static/pdfs/careers/VEC Ad ENG -OCT.pdf",
+        "email": "vec.hr@velammal.edu.in"
+      },
+      {
+        "category": "non_teaching",
+        "title": "Lab Instructor - Mechanical",
+        "pdf_path": "/static/pdfs/careers/VEC Ad Lab instructor.pdf",
+        "email": "vec.hr@velammal.edu.in"
+      }
+    ]
+  }
+]

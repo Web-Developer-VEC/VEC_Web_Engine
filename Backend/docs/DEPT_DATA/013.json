@@ -145,7 +145,7 @@
             "hod_message": [
               "The department of Mechanical Engineering is designed to facilitate for teaching and research in the area of Thermal and Energy, Design and Manufacturing, Material Science, Mechatronics, Industrial automation and Industrial Engineering. A highly skilled, well qualified and motivated team of 20 faculty members, including 10 Doctorates and 9 are pursuing Doctorate, imparts quality education to students and support them to reach greater heights. Faculty members support the students to do various industrial projects, innovative projects carried out through funds received from various government agencies like DST New Gen IEDC, Tamilnadu State Council for Science and Technology, Indian Society for Refrigeration and Air Conditioning etc. A separate project lab facility is established to support the students to get various hands on skill, carryout different project work in the curriculum and support to participate various student’s events. The department regularly organizes events to promote higher studies and entrepreneurship among the students. The department also offering Honours and minor degree to students in emerging thrust areas."
             ],
-            "hod_image": "/static/images/hods/mech.webp",
+            "image_path": "/static/images/hods/mech.webp",
             "designation": "Professor & Head, Dept of Mechanical Engineering",
             "Social_media_links": {
              "linkedin": "https://www.linkedin.com/in/ganapathy-sundaram-esakkimuthu-787163204/?originalSubdomain=in",
@@ -235,16 +235,46 @@
               "designation": "Associate Professor",
               "unique_id": "VEC-013-03-024",
               "socialmedia_links": {
-               "linkedin": "https://www.linkedin.com/in/suresh-sugumar-b7959274",
-               "googlescholar": "https://scholar.google.com/citations?user=t_iu9IkAAAAJ&hl=en",
-               "researchgate": "https://www.researchgate.net/profile/Suresh-Sugumar-3",
-               "orchidprofile": "https://orcid.org/0000-0002-6462-5806",
-               "publonprofile": "",
-              "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57204060327"
-               },
-               "image_path": "/static/images/profile_photos/013/VEC-013-03-024.webp",
-               "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-03-024.pdf"
+                "linkedin": "https://www.linkedin.com/in/suresh-sugumar-b7959274",
+                "googlescholar": "https://scholar.google.com/citations?user=t_iu9IkAAAAJ&hl=en",
+                "researchgate": "https://www.researchgate.net/profile/Suresh-Sugumar-3",
+                "orchidprofile": "https://orcid.org/0000-0002-6462-5806",
+                "publonprofile": "",
+                "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57204060327"
               },
+              "image_path": "/static/images/profile_photos/013/VEC-013-03-024.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-03-024.pdf"
+            },
+            {
+              "name": "Dr. GEETHA R",
+              "designation": "Associate Professor",
+              "unique_id": "VEC-013-04-004",
+              "socialmedia_links": {
+                "linkedin": "https://www.linkedin.com/in/geetha-rajamani-9ba9972a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+                "googlescholar": "",
+                "researchgate": "https://www.researchgate.net/profile/Geetha-Rajamani",
+                "orchidprofile": "",
+                "publonprofile": "",
+                "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57210626865"
+              },
+              "image_path": "/static/images/profile_photos/013/VEC-013-04-004.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-004.pdf"
+            },
+            {
+              "name": "Dr. DEEPAK KUMAR M",
+              "designation": "Associate Professor",
+              "unique_id": "VEC-013-04-001",
+              "socialmedia_links": {
+                "linkedin": "https://www.linkedin.com/in/deepak-kumar-murugan-a20569a4/",
+                "googlescholar": "https://scholar.google.com/citations?user=qSci3AEAAAAJ&hl=en",
+                "researchgate": "",
+                "orchidprofile": "https://orcid.org/0000-0003-3884-3778",
+                "publonprofile": "",
+                "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56297082000"
+              },
+              "image_path": "/static/images/profile_photos/013/VEC-013-04-001.webp",
+              "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-001.pdf"
+            },
               {
               "name": "Dr. KARTHICK M",
               "designation": "Assistant Professor",
@@ -262,21 +292,6 @@
 
               },
               
-          {
-      "name": "Mr. FRANK GLADSON T S",
-      "designation": "Assistant Professor",
-      "unique_id": "VEC-013-04-028",
-      "socialmedia_links": {
-        "linkedin": "",
-        "googlescholar": "https://scholar.google.com/citations?hl=en&pli=1&authuser=1&user=4vvKUoYAAAAJ",
-        "researchgate": "https://www.researchgate.net/profile/Frank-Gladson",
-        "orchidprofile": "https://orcid.org/0000-0001-9460-3686",
-        "publonprofile": "",
-        "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57191980691"
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-04-028.webp",
-      "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-028.pdf"
-    },
     {
       "name": "Mr. CHEZHIAN R",
       "designation": "Assistant Professor",
@@ -291,36 +306,6 @@
       },
       "image_path": "/static/images/profile_photos/013/VEC-013-04-202.webp",
       "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-202.pdf"
-    },
-    {
-      "name": "Dr. GEETHA R",
-      "designation": "Assistant Professor",
-      "unique_id": "VEC-013-04-004",
-      "socialmedia_links": {
-        "linkedin": "https://www.linkedin.com/in/geetha-rajamani-9ba9972a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        "googlescholar": "",
-        "researchgate": "https://www.researchgate.net/profile/Geetha-Rajamani",
-        "orchidprofile": "",
-        "publonprofile": "",
-        "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57210626865"
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-04-004.webp",
-      "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-004.pdf"
-    },
-    {
-      "name": "Dr. DEEPAK KUMAR M",
-      "designation": "Assistant Professor",
-      "unique_id": "VEC-013-04-001",
-      "socialmedia_links": {
-        "linkedin": "https://www.linkedin.com/in/deepak-kumar-murugan-a20569a4/",
-        "googlescholar": "https://scholar.google.com/citations?user=qSci3AEAAAAJ&hl=en",
-        "researchgate": "",
-        "orchidprofile": "https://orcid.org/0000-0003-3884-3778",
-        "publonprofile": "",
-        "scopus": "https://www.scopus.com/authid/detail.uri?authorId=56297082000"
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-04-001.webp",
-      "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-001.pdf"
     },
     {
       "name": "Mr. KARTHIKEYAN M",
@@ -383,21 +368,6 @@
       "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-204.pdf"
     },
     {
-      "name": "Mr. JOHN LEONARD A",
-      "designation": "Assistant Professor",
-      "unique_id": "VEC-013-04-680",
-      "socialmedia_links": {
-        "linkedin": "",
-        "googlescholar": "",
-        "researchgate": "",
-        "orchidprofile": "",
-        "publonprofile": "",
-        "scopus": ""
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-04-680.webp",
-      "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-680.pdf"
-    },
-    {
       "name": "Dr. SIVASANKAR D",
       "designation": "Assistant Professor",
       "unique_id": "VEC-013-04-084",
@@ -441,7 +411,25 @@
       },
       "image_path": "/static/images/profile_photos/013/VEC-013-04-003.webp",
       "pdf_path": "/static/pdfs/faculty_profile/013/VEC-013-04-003.pdf"
-    }]
+    },
+  {
+    
+      "name": "Ms. JENEFER ASHA JEYARANI M",
+      "designation": "Assistant Professor",
+      "unique_id": "VEC-013-04-703",
+      "socialmedia_links": {
+        "linkedin": "",
+        "googlescholar": "",
+        "researchgate": "",
+        "orchidprofile": "",
+        "publonprofile": "",
+        "scopus": ""
+      },
+      "image_path": "/static/images/profile_photos/013/VEC-013-04-703.webp",
+      "pdf_path": ""
+    
+  }
+  ]
       },
       {
         "category": "non_teaching_staff",
@@ -458,21 +446,6 @@
         "scopus": ""
       },
       "image_path": "/static/images/profile_photos/013/VEC-013-05-012.webp",
-      "pdf_path": ""
-    },
-    {
-      "name": "Mr. CHANDRAMOULLI P",
-      "designation": "Lab Instructor",
-      "unique_id": "VEC-013-05-013",
-      "socialmedia_links": {
-        "linkedin": "",
-        "googlescholar": "",
-        "researchgate": "",
-        "orchidprofile": "",
-        "publonprofile": "",
-        "scopus": ""
-      },
-      "image_path": "/static/images/profile_photos/013/VEC-013-05-013.webp",
       "pdf_path": ""
     },
     {

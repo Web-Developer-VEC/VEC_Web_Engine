@@ -516,6 +516,24 @@ def insert_landing_page_sections():
 
     print("landing page sections inserted successfully.")
 
+def insert_career_sections():
+    collection = db["career"]
+    base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    career_file = os.path.join(base_dir, "docs", "career.json")
+
+    with open(career_file, "r", encoding="utf-8") as file:
+        career_data = json.load(file)
+
+        for section in career_data:
+            section_key = section["type"]
+            document = {
+                "type": section_key,
+                "data": section["data"]
+            }
+            collection.insert_one(document)
+
+    print("Career sections inserted successfully.")
+
 def insert_research_data():
     collection = db['research']
     with open('/VEC_Web_Engine/Backend/docs/research.json', "r",encoding="utf-8") as file:
