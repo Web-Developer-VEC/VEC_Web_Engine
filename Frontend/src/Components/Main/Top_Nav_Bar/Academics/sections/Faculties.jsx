@@ -40,7 +40,7 @@ const Faculties = ({ data }) => {
                 firstTile={true}
                 uid={hod_details?.[0]?.unique_id}
                 profile={hod_details?.[0]?.pdf_path}
-                isViewmore={true}
+                // isViewmore={true}
               />
 
               <div className="absolute bottom-[10px] top-[28%] -right-[10%] xl:top-[50%] xl:left-[70%] transform -translate-x-1/2 -translate-y-1/2">
@@ -76,7 +76,7 @@ const Faculties = ({ data }) => {
                     Linkedin={faculty?.socialmedia_links?.linkedin}
                     uid={faculty?.unique_id}
                     profile={faculty?.pdf_path}
-                    isViewmore={true}
+                    // isViewmore={true}
                   />
                 ))}
               </div>
@@ -100,7 +100,7 @@ const Faculties = ({ data }) => {
                     Linkedin={faculty?.socialmedia_links?.linkedin}
                     uid={faculty?.unique_id}
                     profile={faculty?.pdf_path}
-                    isViewmore={false}
+                    // isViewmore={false}
                   />
                 ))}
               </div>       
