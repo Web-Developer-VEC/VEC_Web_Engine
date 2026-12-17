@@ -26,11 +26,7 @@
         },
         {
           "name": "Mandatory Disclosures",
-          "pdf_path": "/uploads/2022/02/VEC-Mandatory_Disclosure-2025-2026.pdf"
-        },
-        {
-          "name": "Faculty List 2026 - 27",
-          "pdf_path": "/uploads/2026/07/Faculty_List_2026-2027.pdf"
+          "pdf_path": "/uploads/2022/02/Mandatory Disclosure Jul 2025.pdf"
         }
       ]
     }
@@ -122,14 +118,6 @@
           {
             "name": "Certificate",
             "pdf_path": "/static/pdfs/about_vec/AISHE/2021-2022/AISHE 2021-2022 Certificate.pdf"
-          },
-          {
-            "name": "Data Capture Format",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2021-2022/AISHE 2021-2022 Data Capture Format .pdf "
-          },
-          {
-            "name": "Teaching Staff Details",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2021-2022/AISHE 2021-2022 Teaching Staff Details.pdf"
           }
         ]
       },
@@ -139,14 +127,6 @@
           {
             "name": "Certificate",
             "pdf_path": "/static/pdfs/about_vec/AISHE/2022-2023/AISHE 2022-2023 Certificate.pdf"
-          },
-          {
-            "name": "Data Capture Format",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2022-2023/AISHE 2022-2023 Data Capture Format.pdf "
-          },
-          {
-            "name": "Teaching Staff Details",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2022-2023/AISHE 2022-2023 Teaching Staff Details.pdf"
           }
         ]
       },
@@ -156,14 +136,6 @@
           {
             "name": "Certificate",
             "pdf_path": "/static/pdfs/about_vec/AISHE/2023-2024/AISHE 2023-2024 Certificate.pdf"
-          },
-          {
-            "name": "Data Capture Format",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2023-2024/AISHE 2023-2024 Data Capture Format.pdf "
-          },
-          {
-            "name": "Teaching Staff Details",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2023-2024/AISHE 2023-2024 Teaching Staff Details.pdf"
           }
         ]
       },
@@ -172,15 +144,24 @@
         "content": [
           {
             "name": "Certificate",
-            "pdf_path": "/static/pdfs/about_vec/AISHE/2024-2025/AISHE 2024-2025 Certificate.pdf"
+            "pdf_path": "/static/pdfs/about_vec/AISHE/2024-2025/AISHE 24-25 Certificate.pdf"
+          }
+        ]
+      },
+      {
+        "category": "2025-2026",
+        "content": [
+          {
+            "name": "Certificate",
+            "pdf_path": "/static/pdfs/about_vec/AISHE/2025-2026/AISHE 2025-26 Provisional Certificate.pdf"
           },
           {
             "name": "Data Capture Format",
-            "pdf_path": ""
+            "pdf_path": "/static/pdfs/about_vec/AISHE/2025-2026/C-16535-DCF.pdf"
           },
           {
             "name": "Teaching Staff Details",
-            "pdf_path": ""
+            "pdf_path": "/static/pdfs/about_vec/AISHE/2025-2026/C-16535-TeachingStaff-DCF.pdf"
           }
         ]
       }
