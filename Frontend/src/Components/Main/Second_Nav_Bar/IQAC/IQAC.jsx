@@ -323,7 +323,7 @@ function IqaMem() {
                                     {title}
                                 </h2>
 
-                                <div className="flex flex-wrap gap-4">
+                                <div className="flex flex-wrap justify-center gap-4">
 
                                     {(group.members || []).map(
                                         (member, i) => (
@@ -504,27 +504,72 @@ function IqaMem() {
     }
 
     function IqaIns() {
+        const [selectedYear, setSelectedYear] = useState(null);
+        const [isYearLoading, setIsYearLoading] = useState(false);
+
+        if (!iqacData) {
+            return (
+                <div className="flex justify-center items-center min-h-screen">
+                    <LoadComp />
+                </div>
+            );
+        }
+
+        const items = Array.isArray(iqacData) ? iqacData : [iqacData];
+        const yearItems = items.filter(item => item && (item.category || item.year));
+        const getLabel = (item) => item?.category || item?.year;
+        const activeItem = yearItems.length > 0
+            ? (yearItems.find(item => getLabel(item) === selectedYear) || yearItems[0])
+            : items[0];
+
+        const handleYearChange = (yearLabel) => {
+            if (yearLabel === getLabel(activeItem)) return;
+            setIsYearLoading(true);
+            setSelectedYear(yearLabel);
+            setTimeout(() => {
+                setIsYearLoading(false);
+            }, 300);
+        };
+
         return (
-            <>
-                {!iqacData ? (
-                    <div className="flex justify-center items-center min-h-screen">
+            <div className="nirf-pdf-container iqac-pdf-container">
+                <h2 className={"basis-full text-center text-[24px] text-brwn dark:text-drkt"}>Institutional Distinctiveness</h2>
+
+                {yearItems.length > 0 && (
+                    <div className="iqac-year-buttons">
+                        {yearItems.map((item, index) => {
+                            const label = getLabel(item);
+                            return (
+                                <button
+                                    key={label || index}
+                                    type="button"
+                                    className={`iqac-year-button ${
+                                        getLabel(activeItem) === label ? "active" : ""
+                                    }`}
+                                    onClick={() => handleYearChange(label)}
+                                >
+                                    {label}
+                                </button>
+                            );
+                        })}
+                    </div>
+                )}
+
+                {isYearLoading ? (
+                    <div className="flex justify-center items-center min-h-[250px]">
                         <LoadComp />
                     </div>
                 ) : (
-                <div className="nirf-pdf-container iqac-pdf-container">
-                    <h2 className={"basis-full text-center text-[24px] text-brwn dark:text-drkt"}>Institutional Distinctiveness</h2>
-
                     <embed
                         className="embed"
-                        src={UrlParser(iqacData[0]?.pdf_path) + "#toolbar=0"}
+                        src={UrlParser(activeItem?.pdf_path) + "#toolbar=0"}
                         type="application/pdf"
                         width="100%"
                         height="600px"
                     />
-                </div>
                 )}
-            </>
-        )
+            </div>
+        );
     }
 
     function IqaPra() {
