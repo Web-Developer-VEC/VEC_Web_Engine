@@ -22,6 +22,7 @@ const UrlParser = (path) => {
 const IQAC = ({ toggle , theme }) => {
     const [selectedCategory, setSelectedCategory] = useState("OVERALL");
     const [iqacData, setIqacData] = useState(null);
+    const [selectedIqacYear, setSelectedIqacYear] = useState("");
     const [isLoading, setLoading] = useState(true);
     const [iqa, setIqa] = useState("Objectives");
     const navigate = useNavigate();
@@ -229,88 +230,139 @@ const IQAC = ({ toggle , theme }) => {
         return renderCoordinatorContent();
     }
 
-    function IqaMem() {
-        const parser = {
-            chairperson: "Chairperson",
-            deansanddepartmentheads: "Deans and Department Heads",
-            seniorteachers: "Senior Teachers",
-            memberfrommanagement: "Member from Management",
-            localprofessionalsocietychapter: "Local Professional Society Chapter",
-            studentmembers: "Student Members",
-            aluminimembers: "Alumni Members",
-            memberfromemployee: "Member from Employee",
-            memberfromindustry: "Member from Industry",
-            stakeholders: "Stakeholders",
-        };
 
-        return (
-            <>
-                {!iqacData ? (
-                    <div className="flex justify-center items-center min-h-screen">
-                        <LoadComp />
-                    </div>
-                ) : (
-                    <div className="mt-8 mb-4 px-4">
-                        {Array.isArray(iqacData) && (
-                            <>
-                                {iqacData?.map((group, idx) => {
-                                    const title = parser[group.category?.toLowerCase()] || group.category;
-                                    return (
-                                    <div key={idx} className="mb-10">
-                                        {/* Group Title */}
-                                        <h2 className="text-2xl font-semibold font-poppins mb-4 text-center text-accn dark:text-drkt">
-                                            {title}
-                                        </h2>
-                    
-                                        {/* Members */}
-                                        <div className="flex flex-wrap gap-4">
-                                        {group.members?.map((member, i) => {
-                                            const isLast = i === group.members.length - 1;
-                                            const isOdd = group.members.length % 2 !== 0;
-                    
-                                            return (
+
+function IqaMem() {
+    const [selectedYear, setSelectedYear] = useState(null);
+    const [isYearLoading, setIsYearLoading] = useState(false);
+
+    const parser = {
+        chairperson: "Chairperson",
+        deansanddepartmentheads: "Deans and Department Heads",
+        seniorteachers: "Senior Teachers",
+        memberfrommanagement: "Member from Management",
+        localprofessionalsocietychapter: "Local Professional Society Chapter",
+        studentmembers: "Student Members",
+        aluminimembers: "Alumni Members",
+        memberfromemployee: "Member from Employee",
+        memberfromemployer: "Member from Employer",
+        memberfromindustry: "Member from Industry",
+        stakeholders: "Stakeholders",
+    };
+
+    if (!Array.isArray(iqacData)) {
+        return <LoadComp />;
+    }
+
+    // Each object represents one academic year (API uses `member` array)
+    const years = iqacData.filter(
+        year => year &&
+        year.category &&
+        (Array.isArray(year.member) || Array.isArray(year.data))
+    );
+
+    const activeYear = years.find(
+        year => year.category === selectedYear
+    ) || years[0];
+
+    const handleYearChange = (yearCategory) => {
+        if (yearCategory === activeYear?.category) return;
+        setIsYearLoading(true);
+        setSelectedYear(yearCategory);
+        setTimeout(() => {
+            setIsYearLoading(false);
+        }, 300);
+    };
+
+    const groupsToRender = years.length > 0
+        ? (activeYear?.member || activeYear?.data || [])
+        : iqacData.filter(group => group && Array.isArray(group.members));
+
+    return (
+        <div className="iqac-members-container">
+
+            {/* Academic Year Buttons */}
+            {years.length > 0 && (
+                <div className="iqac-year-buttons">
+                    {years.map((year, index) => (
+                        <button
+                            key={year.category || index}
+                            type="button"
+                            className={`iqac-year-button ${
+                                activeYear?.category === year.category
+                                    ? "active"
+                                    : ""
+                            }`}
+                            onClick={() =>
+                                handleYearChange(year.category)
+                            }
+                        >
+                            {year.category}
+                        </button>
+                    ))}
+                </div>
+            )}
+
+            {/* Members Details */}
+            {isYearLoading ? (
+                <div className="flex justify-center items-center min-h-[250px]">
+                    <LoadComp />
+                </div>
+            ) : groupsToRender.length > 0 && (
+                <div className="iqac-year-details">
+
+                    {groupsToRender.map((group, idx) => {
+                        const title =
+                            parser[group.category?.toLowerCase()] ||
+                            group.category;
+
+                        return (
+                            <div key={idx} className="mb-10">
+
+                                <h2 className="text-2xl font-semibold text-center text-accn dark:text-drkt mb-4">
+                                    {title}
+                                </h2>
+
+                                <div className="flex flex-wrap justify-center gap-4">
+
+                                    {(group.members || []).map(
+                                        (member, i) => (
                                             <div
                                                 key={i}
-                                                className={`
-                                                ${
-                                                    group.members.length === 1
-                                                    ? "basis-full max-w-xl mx-auto"
-                                                    : isLast && isOdd
-                                                    ? "md:basis-[48%] md:mx-auto"
-                                                    : "md:basis-[48%]"
-                                                } 
-                                                py-2 px-4 rounded-xl border-l-4 border-secd dark:border-drks
-                                                bg-[color-mix(in_srgb,theme(colors.prim)_95%,black)]
-                                                dark:bg-[color-mix(in_srgb,theme(colors.drkp)_95%,white)] 
-                                                transition-colors duration-300 ease-in basis=full w-full
-                                                `}
+                                                className="py-2 px-4 rounded-xl border-l-4 border-secd dark:border-drks w-full md:basis-[48%] bg-[color-mix(in_srgb,theme(colors.prim)_95%,black)] dark:bg-[color-mix(in_srgb,theme(colors.drkp)_95%,white)]"
                                             >
-                                                <p className="text-xl font-poppins">{member.name}</p>
+                                                <p className="text-xl font-poppins">
+                                                    {member.name}
+                                                </p>
+
                                                 {member.designation && (
                                                     <p className="text-sm text-accn dark:text-drka">
                                                         {member.designation}
                                                     </p>
                                                 )}
+
                                                 {member.role && (
                                                     <p className="text-sm text-accn dark:text-drka">
                                                         {member.role}
                                                     </p>
                                                 )}
                                             </div>
-                                            );
-                                        })}
-                                        </div>
-                                    </div>
-                                    );
-                                })}
-                            
-                            </>
-                        )}
-                    </div>
-                )}
-            </>
-        );
-    }
+                                        )
+                                    )}
+
+                                </div>
+                            </div>
+                        );
+                    })}
+
+                </div>
+            )}
+
+        </div>
+    );
+}
+
+
 
     function IqaMet() {
         return (
@@ -452,27 +504,72 @@ const IQAC = ({ toggle , theme }) => {
     }
 
     function IqaIns() {
+        const [selectedYear, setSelectedYear] = useState(null);
+        const [isYearLoading, setIsYearLoading] = useState(false);
+
+        if (!iqacData) {
+            return (
+                <div className="flex justify-center items-center min-h-screen">
+                    <LoadComp />
+                </div>
+            );
+        }
+
+        const items = Array.isArray(iqacData) ? iqacData : [iqacData];
+        const yearItems = items.filter(item => item && (item.category || item.year));
+        const getLabel = (item) => item?.category || item?.year;
+        const activeItem = yearItems.length > 0
+            ? (yearItems.find(item => getLabel(item) === selectedYear) || yearItems[0])
+            : items[0];
+
+        const handleYearChange = (yearLabel) => {
+            if (yearLabel === getLabel(activeItem)) return;
+            setIsYearLoading(true);
+            setSelectedYear(yearLabel);
+            setTimeout(() => {
+                setIsYearLoading(false);
+            }, 300);
+        };
+
         return (
-            <>
-                {!iqacData ? (
-                    <div className="flex justify-center items-center min-h-screen">
+            <div className="nirf-pdf-container iqac-pdf-container">
+                <h2 className={"basis-full text-center text-[24px] text-brwn dark:text-drkt"}>Institutional Distinctiveness</h2>
+
+                {yearItems.length > 0 && (
+                    <div className="iqac-year-buttons">
+                        {yearItems.map((item, index) => {
+                            const label = getLabel(item);
+                            return (
+                                <button
+                                    key={label || index}
+                                    type="button"
+                                    className={`iqac-year-button ${
+                                        getLabel(activeItem) === label ? "active" : ""
+                                    }`}
+                                    onClick={() => handleYearChange(label)}
+                                >
+                                    {label}
+                                </button>
+                            );
+                        })}
+                    </div>
+                )}
+
+                {isYearLoading ? (
+                    <div className="flex justify-center items-center min-h-[250px]">
                         <LoadComp />
                     </div>
                 ) : (
-                <div className="nirf-pdf-container iqac-pdf-container">
-                    <h2 className={"basis-full text-center text-[24px] text-brwn dark:text-drkt"}>Institutional Distinctiveness</h2>
-
                     <embed
                         className="embed"
-                        src={UrlParser(iqacData[0]?.pdf_path) + "#toolbar=0"}
+                        src={UrlParser(activeItem?.pdf_path) + "#toolbar=0"}
                         type="application/pdf"
                         width="100%"
                         height="600px"
                     />
-                </div>
                 )}
-            </>
-        )
+            </div>
+        );
     }
 
     function IqaPra() {

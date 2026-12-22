@@ -111,7 +111,7 @@ const Head = () => {
                 {hrd: false, ttl: "Admin Office", sup: [], lnk: "/admin"},
                 {hrd: false, ttl: "Administrative Committee", sup: [], lnk: "/committee"},
                 {hrd: false, ttl:"Handbook",sup:[],lnk:"/handbook"},
-                {hrd: false, ttl:"HR Handbook",sup:[],lnk:UrlParser(HrHandbook?.pdf_path[0]), openInNewTab: true},
+                {hrd: false, ttl:"HR Handbook",sup:[],lnk:UrlParser(HrHandbook?.pdf_path?.[0]), openInNewTab: true},
                 {hrd: false, ttl: "Organization Chart", sup: [], lnk: "/clg-org"},
             ], 
         },
