@@ -19,7 +19,7 @@
 .iqac-year-button:hover,
 .iqac-year-button.active {
   color: #fff;
-  background-color: #830000;
+  background-color: #C29D02;
 }
 
 .iqac-details {
@@ -629,4 +629,152 @@
   .coordinator-phone a {
     word-break: break-word;
   }
+}
+
+/* IQAC Academic Year Navigation */
+
+.iqac-members-container {
+    width: 100%;
+    padding: 30px 20px;
+}
+
+.iqac-year-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin: 15px auto 40px;
+}
+
+.iqac-year-button {
+    width: 178px;
+    min-height: 52px;
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 9px;
+
+    background-color: #fdcc01;
+    color: #000;
+
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease-in-out;
+}
+
+.iqac-year-button:hover {
+    background-color: #C29D02;
+    color: #fff;
+}
+
+.iqac-year-button.active {
+    background-color: #C29D02;
+    color: #fff;
+}
+
+.iqac-year-content {
+    width: 100%;
+    margin: 0 auto;
+    animation: iqacYearFade 0.4s ease-in-out;
+}
+
+@keyframes iqacYearFade {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .iqac-members-container {
+        padding: 20px 10px;
+    }
+
+    .iqac-year-navigation {
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+
+    .iqac-year-button {
+        width: 150px;
+        min-height: 46px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .iqac-year-navigation {
+        gap: 8px;
+    }
+
+    .iqac-year-button {
+        width: calc(50% - 8px);
+        font-size: 14px;
+        padding: 10px 5px;
+    }
+}
+
+.iqac-members-container {
+    width: 100%;
+    padding: 20px;
+}
+
+.iqac-year-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px auto 35px;
+}
+
+.iqac-year-button {
+    width: 180px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background-color: #fdcc03;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.iqac-year-button:hover,
+.iqac-year-button.active {
+    background-color:#620000;
+    color: white;
+}
+
+.iqac-year-details {
+    width: 100%;
+    animation: fade-in 0.5s ease-in-out;
+}
+
+@media (max-width: 600px) {
+    .iqac-year-buttons {
+        gap: 8px;
+    }
+
+    .iqac-year-button {
+        width: 145px;
+        font-size: 15px;
+        padding: 10px;
+    }
 }
