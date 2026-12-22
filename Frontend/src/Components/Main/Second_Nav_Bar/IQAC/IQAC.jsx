@@ -377,22 +377,22 @@ function IqaMem() {
                         Minutes of Meetings
                     </h2>
                     <div className="flex justify-center p-4 w-full">
-                        <div className="overflow-x-auto border rounded-lg shadow-md">
-                        <table className="w-[1000px] department-table">
-                            <thead className="bg-gry">
+                        <div className="iqac-table-wrapper">
+                        <table className="iqac-table">
+                            <thead>
                             <tr>
-                                <th className="text-center px-4 py-2 text-text w-2">S.No</th>
-                                <th className="text-center px-4 py-2 text-text">Year</th>
-                                <th className="text-center px-4 py-2 text-text">ODD /EVEN</th>
-                                <th className="text-center px-4 py-2 text-text">Conducted On</th>
-                                <th className="text-center px-4 py-2 text-text">Links</th>
+                                <th className="text-center w-16">S.No</th>
+                                <th className="text-center">Year</th>
+                                <th className="text-center">ODD / EVEN</th>
+                                <th className="text-center">Conducted On</th>
+                                <th className="text-center">Links</th>
                             </tr>
                             </thead>
                             <tbody>
                             {Array.isArray(iqacData) &&
                                 iqacData?.map((dept, deptIndex) => (
                                 <tr key={deptIndex}>
-                                    <td className="text-center w-2">{deptIndex + 1}</td>
+                                    <td className="text-center">{deptIndex + 1}</td>
                                     <td className="text-center">{dept?.year}</td>
                                     <td className="text-center">{dept?.type}</td>
                                     <td className="text-center">{dept?.conducted_on}</td>
@@ -401,7 +401,7 @@ function IqaMem() {
                                             href={UrlParser(dept?.pdf_path) || "#"}
                                             target={dept?.pdf_path ? "_blank" : ""}
                                             rel="noopener noreferrer"
-                                            className="text-blue-600 underline"
+                                            className="iqac-pdf-link"
                                         >
                                         View PDF
                                         </a>
@@ -431,21 +431,21 @@ function IqaMem() {
                     Academic and Administrative Audit
                 </h2>
                 <div className="flex justify-center p-4 w-full">
-                    <div className="overflow-x-auto border rounded-lg shadow-md">
-                    <table className="w-[1000px] department-table">
-                        <thead className="bg-gry">
+                    <div className="iqac-table-wrapper">
+                    <table className="iqac-table">
+                        <thead>
                         <tr>
-                            <th className="text-center px-4 py-2 text-text w-2">S.No</th>
-                            <th className="text-center px-4 py-2 text-text">Departments</th>
-                            <th className="text-center px-4 py-2 text-text">Reports</th>
+                            <th className="text-center w-16">S.No</th>
+                            <th className="text-left">Departments</th>
+                            <th className="text-center">Reports</th>
                         </tr>
                         </thead>
                         <tbody>
                         {Array.isArray(iqacData) &&
                             iqacData?.map((dept, deptIndex) => (
                             <tr key={deptIndex}>
-                                <td className="text-center w-2">{deptIndex + 1}</td>
-                                <td>{dept?.department_name}</td>
+                                <td className="text-center">{deptIndex + 1}</td>
+                                <td className="text-left">{dept?.department_name}</td>
                                 <td className="text-center">
                                 <ul className="reportlist">
                                     {Array.isArray(dept?.pdf_path) && dept?.pdf_path?.map((rep, repIndex) => (
@@ -454,7 +454,7 @@ function IqaMem() {
                                             href={UrlParser(rep) || "#"}
                                             target={rep ? "_blank" : ""}
                                             rel="noopener noreferrer"
-                                            className="text-blue-600 underline"
+                                            className="iqac-pdf-link"
                                         >
                                         {dept?.year[repIndex]}
                                         </a>
@@ -585,22 +585,22 @@ function IqaMem() {
                     Best Practices
                 </h2>
                 <div className="flex justify-center p-4 w-full">
-                    <div className="overflow-x-auto border rounded-lg shadow-md">
-                    <table className="w-[800px] department-table">
-                        <thead className="bg-gry">
+                    <div className="iqac-table-wrapper max-w-[850px]">
+                    <table className="iqac-table">
+                        <thead>
                         <tr>
-                            <th className="text-center px-4 py-2 text-text w-2">S.No</th>
-                            <th className="text-center px-4 py-2 text-text">Year</th>
-                            <th className="text-center px-4 py-2 text-text">Best Practices</th>
+                            <th className="text-center w-16">S.No</th>
+                            <th className="text-center">Year</th>
+                            <th className="text-left">Best Practices</th>
                         </tr>
                         </thead>
                         <tbody>
                         {Array.isArray(iqacData) &&
                             iqacData?.map((dept, deptIndex) => (
                             <tr key={deptIndex}>
-                                <td className="text-center w-2">{deptIndex + 1}</td>
-                                <td className="text-center">{dept?.year}</td>
-                                <td>
+                                <td className="text-center">{deptIndex + 1}</td>
+                                <td className="text-center whitespace-nowrap">{dept?.year}</td>
+                                <td className="text-left">
                                 <ul className="reportlist">
                                     {Array.isArray(dept?.title) && dept?.title?.map((title, repIndex) => (
                                     <li key={repIndex}>
@@ -608,7 +608,7 @@ function IqaMem() {
                                             href={UrlParser(dept?.pdf_path) || "#"}
                                             target={dept?.pdf_path ? "_blank" : ""}
                                             rel="noopener noreferrer"
-                                            className="text-blue-600 underline cursor-pointer"
+                                            className="iqac-pdf-link cursor-pointer"
                                         >
                                         {title}
                                         </a>
@@ -664,27 +664,27 @@ function IqaMem() {
                     AQAR
                 </h2>
                 <div className="flex justify-center p-4 w-full">
-                    <div className="overflow-x-auto border rounded-lg shadow-md">
-                    <table className="w-[600px] department-table">
-                        <thead className="bg-gry">
+                    <div className="iqac-table-wrapper max-w-[650px]">
+                    <table className="iqac-table">
+                        <thead>
                         <tr>
-                            <th className="text-center px-4 py-2 text-text w-2">S.No</th>
-                            <th className="text-center px-4 py-2 text-text">Year</th>
-                            <th className="text-center px-4 py-2 text-text">Links</th>
+                            <th className="text-center w-16">S.No</th>
+                            <th className="text-center">Year</th>
+                            <th className="text-center">Links</th>
                         </tr>
                         </thead>
                         <tbody>
                         {Array.isArray(iqacData) &&
                             iqacData?.map((aqar, deptIndex) => (
                             <tr key={deptIndex}>
-                                <td className="text-center w-2">{deptIndex + 1}</td>
+                                <td className="text-center">{deptIndex + 1}</td>
                                 <td className="text-center">{aqar?.year}</td>
                                 <td className="text-center">
                                     <a
                                         href={UrlParser(aqar?.pdf_path) || "#"}
                                         target={aqar?.pdf_path ? "_blank" : ""}
                                         rel="noopener noreferrer"
-                                        className="text-blue-600 underline cursor-pointer"
+                                        className="iqac-pdf-link cursor-pointer"
                                     >
                                     View PDF
                                     </a>

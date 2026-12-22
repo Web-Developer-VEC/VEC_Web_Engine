@@ -26,274 +26,1095 @@
     "type": "members",
     "data": [
       {
-        "category": "Chairperson",
-        "members": [
+        "category": "2023-2024",
+        "member": [
           {
-            "name": "Dr. SATISH KUMAR S",
-            "designation": "Chairperson",
-            "role": "Principal, Velammal Engineering College",
-            "image_path": "/static/images/principal_data/principal_photo.webp"
+            "category": "Chairperson",
+            "members": [
+              {
+                "name": "Dr. SATISH KUMAR S",
+                "designation": "Chairperson",
+                "role": "Principal, Velammal Engineering College",
+                "image_path": "/static/images/principal_data/principal_photo.webp"
+              }
+            ]
+          },
+          {
+            "category": "Coordinator",
+            "members": [
+              {
+                "name": "Dr. GUNASUNDARI S",
+                "designation": "Coordinator",
+                "role": "Professor, Dept of Computer Science and Engineering",
+                "image_path": "/static/images/profile_photos/005/VEC-005-03-106.webp"
+              }
+            ]
+          },
+          {
+            "category": "Senior Administrative Officers",
+            "members": [
+              {
+                "name": "Dr. JEBAMALAR A",
+                "designation": " Dean, Academics",
+                "role": "Professor & Head, Department of Civil Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_a_jebamalar.webp"
+              },
+              {
+                "name": "Dr. MARY JOANS S",
+                "designation": "Dean, Faculty Development and Welfare",
+                "role": "Professor & Head, Department of Electronics and Communication Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_s_mary_jones.webp"
+              },
+              {
+                "name": "Dr. JEEVAA KATIRAVAN",
+                "designation": "Dean, Planning and Development",
+                "role": "Professor & Head, Department of Information Technology,",
+                "image_path": "/static/images/dean_and_associates/dr_jeeva_katiravan.webp"
+              },
+              {
+                "name": "Dr. GANAPATHY SUNDARAM E",
+                "designation": "Dean, Accreditations and Ranking",
+                "role": "Professor & Head, Department of Mechanical Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_e_ganapathy_sundaram.webp"
+              },
+              {
+                "name": "Dr. BALAJI GANESH A",
+                "designation": "Dean, Research & Development",
+                "role": "Professor & Head, Department of Computer Science and Engineering,",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SHAHIL KIRUPAVATHY S",
+                "designation": "Dean, Student Development and welfare",
+                "role": "Professor & Head, Department of Physics,",
+                "image_path": "/static/images/dean_and_associates/dr_s_shahil_kirupavathy.webp"
+              },
+              {
+                "name": "Mr. ARUN RAMASWAMI A",
+                "designation": "Dean, Corporate relations and Higher Studies",
+                "role": "",
+                "image_path": "/static/images/dean_and_associates/mr_arun_ramasamy.webp"
+              },
+              {
+                "name": "Dr. SRINATH S",
+                "designation": "Controller of Examination",
+                "role": "",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. VISU P",
+                "designation": "Associate Dean, Accrediations and Ranking",
+                "role": "Professor & Head, Department of Artificial Intelligence and Data Science",
+                "image_path": "/static/images/dean_and_associates/dr_p_visu.webp"
+              },
+              {
+                "name": "Dr. BASKARA SETHUPATHY S",
+                "designation": "Associate Dean, Research & Development",
+                "role": "Professor & Head, Department of Automobile Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_s_bhaskara_sethupathy.webp"
+              },
+              {
+                "name": "Dr. MURUGESHWARI B",
+                "designation": "",
+                "role": "Professor & Head, Department of Computer Science and Engineering ",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SURESHKUMAR K",
+                "desgination": "",
+                "role": "Professor & Head, Department of Electrical and Electronics Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_k_suresh_kumar.webp"
+              },
+              {
+                "name": "Dr. BRIJET Z",
+                "designation": "",
+                "role": "Professor & Head, Department of Electronics and Instrumentation Engineering ",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. NIRMALRAJ A",
+                "designation": "",
+                "role": "Professor & Head, Department of Master of Business Administration",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. BASKARAN V",
+                "designation": "",
+                "role": "Head, Department of English",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. MOHAMED SIKKANDER A",
+                "designation": "",
+                "role": "Assoc. Professor & Head, Department of Chemistry",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. RAJESWARAN S",
+                "designation": "",
+                "role": "Professor & Head, Deptartment of Mathematics",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. MUTHIAH M.M",
+                "designation": "",
+                "role": "Head, Department of Tamil",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Teachers To Represent In All Levels",
+            "members": [
+              {
+                "name": "Dr. AROKIA JASWIN M",
+                "role": "Professor, Department of Mechanical Engineering",
+                "designation": "Associate Dean, Academics",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. MANJU S",
+                "role": "Assistant Professor, Department of Electronics and Communication Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. DAYAKAR C.V",
+                "role": "Assistant Professor, Department of Electronics and Instrumentation Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. GEETHA R",
+                "role": "Assistant Professor, Department of Electrical and Electronics Engineering",
+                "designation": "Associate Dean,Student Development and welfare",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. RAJALAKSHMI S",
+                "role": "Asso Professor, Department of Computer Science and Engineering",
+                "designation": "Associate Dean, Planning and Development",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Member From Management",
+            "members": [
+              {
+                "name": "Mr. KUMAR R",
+                "role": "AVP(Finance),Velammal Educational Trust",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Local Society",
+            "members": [
+              {
+                "name": "Mr. RAJHA RAJESWARAN T.A",
+                "role": "Assistant Professor, Department of Civil Engineering",
+                "designation": "Secretary-chennai Centre, ACCE(I) Association of Consulting civil Engineers(India)",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Employers",
+            "members": [
+              {
+                "name": "Mr. RAGHURAMAN KRISHNAMOORTHY",
+                "role": "Associate Vice President Cognizant",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Stakeholders",
+            "members": [
+              {
+                "name": "Dr. THIRUVENKADAM S",
+                "role": "Professor/EEE, VIT, Vellore Campus",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. ARUNRAJ M",
+                "role": "Google India, Senior Software Engineer",
+                "designation": "Information Technology 2010 Batch",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. KUGHAN E",
+                "role": "Chargebee, Senior Software Engineer",
+                "designation": "Computer Science and Engineering 2017 Batch",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Alumni",
+            "members": [
+              {
+                "name": "Mr. ARAVIND RAMESH",
+                "role": "Managing Director, Vetri Pressing Pvt. Limited",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Students",
+            "members": [
+              {
+                "name": "Ms. NIHARIKA B",
+                "role": "Final Year student, Artificial Intelligence and Data Science",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. KARPAGAVINAYAGAM A.L",
+                "role": "Final Year student, Information Technology",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. RANJANA D",
+                "role": "Final Year student, Electronics and Communication Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. ABINAND P",
+                "role": "Final Year student, Computer Science and Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. GIFTSON A.S",
+                "role": "Final Year student, Mechanical Engineering",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
           }
         ]
       },
       {
-        "category": "Coordinator",
-        "members": [
+        "category": "2024-2025",
+        "member": [
           {
-            "name": "Dr. GUNASUNDARI S",
-            "designation": "Coordinator",
-            "role": "Professor, Dept of Computer Science and Engineering",
-            "image_path": "/static/images/profile_photos/005/VEC-005-03-106.webp"
+            "category": "Chairperson",
+            "members": [
+              {
+                "name": "Dr. SATISH KUMAR S",
+                "designation": "Chairperson",
+                "role": "Principal, Velammal Engineering College",
+                "image_path": "/static/images/principal_data/principal_photo.webp"
+              }
+            ]
+          },
+          {
+            "category": "Coordinator",
+            "members": [
+              {
+                "name": "Dr. GUNASUNDARI S",
+                "designation": "Coordinator",
+                "role": "Professor, Dept of Computer Science and Engineering",
+                "image_path": "/static/images/profile_photos/005/VEC-005-03-106.webp"
+              }
+            ]
+          },
+          {
+            "category": "Senior Administrative Officers",
+            "members": [
+              {
+                "name": "Dr. JEBAMALAR A",
+                "designation": " Dean, Academics",
+                "role": "Professor & Head, Department of Civil Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_a_jebamalar.webp"
+              },
+              {
+                "name": "Dr. MARY JOANS S",
+                "designation": "Dean, Faculty Development and Welfare",
+                "role": "Professor & Head, Department of Electronics and Communication Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_s_mary_jones.webp"
+              },
+              {
+                "name": "Dr. JEEVAA KATIRAVAN",
+                "designation": "Dean, Planning and Development",
+                "role": "Professor & Head, Department of Information Technology,",
+                "image_path": "/static/images/dean_and_associates/dr_jeeva_katiravan.webp"
+              },
+              {
+                "name": "Dr. GANAPATHY SUNDARAM E",
+                "designation": "Dean, Accreditations and Ranking",
+                "role": "Professor & Head, Department of Mechanical Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_e_ganapathy_sundaram.webp"
+              },
+              {
+                "name": "Dr. BALAJI GANESH A",
+                "designation": "Dean, Research & Development",
+                "role": "Professor & Head, Department of Computer Science and Engineering,",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SHAHIL KIRUPAVATHY S",
+                "designation": "Dean, Student Development and welfare",
+                "role": "Professor & Head, Department of Physics,",
+                "image_path": "/static/images/dean_and_associates/dr_s_shahil_kirupavathy.webp"
+              },
+              {
+                "name": "Mr. ARUN RAMASWAMI A",
+                "designation": "Dean, Corporate relations and Higher Studies",
+                "role": "",
+                "image_path": "/static/images/dean_and_associates/mr_arun_ramasamy.webp"
+              },
+              {
+                "name": "Dr. SRINATH S",
+                "designation": "Controller of Examination",
+                "role": "",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. VISU P",
+                "designation": "Associate Dean, Accrediations and Ranking",
+                "role": "Professor & Head, Department of Artificial Intelligence and Data Science",
+                "image_path": "/static/images/dean_and_associates/dr_p_visu.webp"
+              },
+              {
+                "name": "Dr. BASKARA SETHUPATHY S",
+                "designation": "Associate Dean, Research & Development",
+                "role": "Professor & Head, Department of Automobile Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_s_bhaskara_sethupathy.webp"
+              },
+              {
+                "name": "Dr. MURUGESHWARI B",
+                "designation": "",
+                "role": "Professor & Head, Department of Computer Science and Engineering ",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SURESHKUMAR K",
+                "desgination": "",
+                "role": "Professor & Head, Department of Electrical and Electronics Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_k_suresh_kumar.webp"
+              },
+              {
+                "name": "Dr. BRIJET Z",
+                "designation": "",
+                "role": "Professor & Head, Department of Electronics and Instrumentation Engineering ",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. NIRMALRAJ A",
+                "designation": "",
+                "role": "Professor & Head, Department of Master of Business Administration",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. BASKARAN V",
+                "designation": "",
+                "role": "Head, Department of English",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. MOHAMED SIKKANDER A",
+                "designation": "",
+                "role": "Assoc. Professor & Head, Department of Chemistry",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. RAJESWARAN S",
+                "designation": "",
+                "role": "Professor & Head, Deptartment of Mathematics",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. MUTHIAH M.M",
+                "designation": "",
+                "role": "Head, Department of Tamil",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Teachers To Represent In All Levels",
+            "members": [
+              {
+                "name": "Dr. AROKIA JASWIN M",
+                "role": "Professor, Department of Mechanical Engineering",
+                "designation": "Associate Dean, Academics",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. MANJU S",
+                "role": "Assistant Professor, Department of Electronics and Communication Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. DAYAKAR C.V",
+                "role": "Assistant Professor, Department of Electronics and Instrumentation Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. GEETHA R",
+                "role": "Assistant Professor, Department of Electrical and Electronics Engineering",
+                "designation": "Associate Dean,Student Development and welfare",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. RAJALAKSHMI S",
+                "role": "Asso Professor, Department of Computer Science and Engineering",
+                "designation": "Associate Dean, Planning and Development",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Member From Management",
+            "members": [
+              {
+                "name": "Mr. KUMAR R",
+                "role": "AVP(Finance),Velammal Educational Trust",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Local Society",
+            "members": [
+              {
+                "name": "Mr. RAJHA RAJESWARAN T.A",
+                "role": "Assistant Professor, Department of Civil Engineering",
+                "designation": "Secretary-chennai Centre, ACCE(I) Association of Consulting civil Engineers(India)",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Employers",
+            "members": [
+              {
+                "name": "Mr. RAGHURAMAN KRISHNAMOORTHY",
+                "role": "Associate Vice President Cognizant",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Stakeholders",
+            "members": [
+              {
+                "name": "Dr. THIRUVENKADAM S",
+                "role": "Professor/EEE, VIT, Vellore Campus",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. ARUNRAJ M",
+                "role": "Google India, Senior Software Engineer",
+                "designation": "Information Technology 2010 Batch",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. KUGHAN E",
+                "role": "Chargebee, Senior Software Engineer",
+                "designation": "Computer Science and Engineering 2017 Batch",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Alumni",
+            "members": [
+              {
+                "name": "Mr. ARAVIND RAMESH",
+                "role": "Managing Director, Vetri Pressing Pvt. Limited",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
+          },
+          {
+            "category": "Nominee From Students",
+            "members": [
+              {
+                "name": "Ms. NIHARIKA B",
+                "role": "Final Year student, Artificial Intelligence and Data Science",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. KARPAGAVINAYAGAM A.L",
+                "role": "Final Year student, Information Technology",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. RANJANA D",
+                "role": "Final Year student, Electronics and Communication Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. ABINAND P",
+                "role": "Final Year student, Computer Science and Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. GIFTSON A.S",
+                "role": "Final Year student, Mechanical Engineering",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
           }
         ]
       },
       {
-        "category": "Senior Administrative Officers",
-        "members": [
+        "category": "2025-2026",
+        "member": [
           {
-            "name": "Dr. JEBAMALAR A",
-            "designation": " Dean, Academics",
-            "role": "Professor & Head, Department of Civil Engineering,",
-            "image_path": "/static/images/dean_and_associates/dr_a_jebamalar.webp"
+            "category": "Chairperson",
+            "members": [
+              {
+                "name": "Dr. SATISH KUMAR S",
+                "designation": "Chairperson",
+                "role": "Principal, Velammal Engineering College",
+                "image_path": "/static/images/principal_data/principal_photo.webp"
+              }
+            ]
           },
           {
-            "name": "Dr. MARY JOANS S",
-            "designation": "Dean, Faculty Development and Welfare",
-            "role": "Professor & Head, Department of Electronics and Communication Engineering,",
-            "image_path": "/static/images/dean_and_associates/dr_s_mary_jones.webp"
+            "category": "Coordinator",
+            "members": [
+              {
+                "name": "Dr. GUNASUNDARI S",
+                "designation": "Coordinator",
+                "role": "Professor, Dept of Computer Science and Engineering",
+                "image_path": "/static/images/profile_photos/005/VEC-005-03-106.webp"
+              }
+            ]
           },
           {
-            "name": "Dr. JEEVAA KATIRAVAN",
-            "designation": "Dean, Planning and Development",
-            "role": "Professor & Head, Department of Information Technology,",
-            "image_path": "/static/images/dean_and_associates/dr_jeeva_katiravan.webp"
+            "category": "Senior Administrative Officers",
+            "members": [
+              {
+                "name": "Dr. JEBAMALAR A",
+                "designation": " Dean, Academics",
+                "role": "Professor & Head, Department of Civil Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_a_jebamalar.webp"
+              },
+              {
+                "name": "Dr. MARY JOANS S",
+                "designation": "Dean, Faculty Development and Welfare",
+                "role": "Professor & Head, Department of Electronics and Communication Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_s_mary_jones.webp"
+              },
+              {
+                "name": "Dr. JEEVAA KATIRAVAN",
+                "designation": "Dean, Planning and Development",
+                "role": "Professor & Head, Department of Information Technology,",
+                "image_path": "/static/images/dean_and_associates/dr_jeeva_katiravan.webp"
+              },
+              {
+                "name": "Dr. GANAPATHY SUNDARAM E",
+                "designation": "Dean, Accreditations and Ranking",
+                "role": "Professor & Head, Department of Mechanical Engineering,",
+                "image_path": "/static/images/dean_and_associates/dr_e_ganapathy_sundaram.webp"
+              },
+              {
+                "name": "Dr. BALAJI GANESH A",
+                "designation": "Dean, Research & Development",
+                "role": "Professor & Head, Department of Computer Science and Engineering,",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SHAHIL KIRUPAVATHY S",
+                "designation": "Dean, Student Development and welfare",
+                "role": "Professor & Head, Department of Physics,",
+                "image_path": "/static/images/dean_and_associates/dr_s_shahil_kirupavathy.webp"
+              },
+              {
+                "name": "Mr. ARUN RAMASWAMI A",
+                "designation": "Dean, Corporate relations and Higher Studies",
+                "role": "",
+                "image_path": "/static/images/dean_and_associates/mr_arun_ramasamy.webp"
+              },
+              {
+                "name": "Dr. SRINATH S",
+                "designation": "Controller of Examination",
+                "role": "",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. VISU P",
+                "designation": "Associate Dean, Accrediations and Ranking",
+                "role": "Professor & Head, Department of Artificial Intelligence and Data Science",
+                "image_path": "/static/images/dean_and_associates/dr_p_visu.webp"
+              },
+              {
+                "name": "Dr. BASKARA SETHUPATHY S",
+                "designation": "Associate Dean, Research & Development",
+                "role": "Professor & Head, Department of Automobile Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_s_bhaskara_sethupathy.webp"
+              },
+              {
+                "name": "Dr. MURUGESHWARI B",
+                "designation": "",
+                "role": "Professor & Head, Department of Computer Science and Engineering ",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SURESHKUMAR K",
+                "desgination": "",
+                "role": "Professor & Head, Department of Electrical and Electronics Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_k_suresh_kumar.webp"
+              },
+              {
+                "name": "Dr. BRIJET Z",
+                "designation": "",
+                "role": "Professor & Head, Department of Electronics and Instrumentation Engineering ",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. NIRMALRAJ A",
+                "designation": "",
+                "role": "Professor & Head, Department of Master of Business Administration",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. BASKARAN V",
+                "designation": "",
+                "role": "Head, Department of English",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. MOHAMED SIKKANDER A",
+                "designation": "",
+                "role": "Assoc. Professor & Head, Department of Chemistry",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. RAJESWARAN S",
+                "designation": "",
+                "role": "Professor & Head, Deptartment of Mathematics",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. MUTHIAH M.M",
+                "designation": "",
+                "role": "Head, Department of Tamil",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Dr. GANAPATHY SUNDARAM E",
-            "designation": "Dean, Accreditations and Ranking",
-            "role": "Professor & Head, Department of Mechanical Engineering,",
-            "image_path": "/static/images/dean_and_associates/dr_e_ganapathy_sundaram.webp"
+            "category": "Teachers To Represent In All Levels",
+            "members": [
+              {
+                "name": "Dr. AROKIA JASWIN M",
+                "role": "Professor, Department of Mechanical Engineering",
+                "designation": "Associate Dean, Academics",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. MANJU S",
+                "role": "Assistant Professor, Department of Electronics and Communication Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. DAYAKAR C.V",
+                "role": "Assistant Professor, Department of Electronics and Instrumentation Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. GEETHA R",
+                "role": "Assistant Professor, Department of Electrical and Electronics Engineering",
+                "designation": "Associate Dean,Student Development and welfare",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. RAJALAKSHMI S",
+                "role": "Asso Professor, Department of Computer Science and Engineering",
+                "designation": "Associate Dean, Planning and Development",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Dr. BALAJI GANESH A",
-            "designation": "Dean, Research & Development",
-            "role": "Professor & Head, Department of Computer Science and Engineering,",
-            "image_path": ""
+            "category": "Member From Management",
+            "members": [
+              {
+                "name": "Mr. KUMAR R",
+                "role": "AVP(Finance),Velammal Educational Trust",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Dr. SHAHIL KIRUPAVATHY S",
-            "designation": "Dean, Student Development and welfare",
-            "role": "Professor & Head, Department of Physics,",
-            "image_path": "/static/images/dean_and_associates/dr_s_shahil_kirupavathy.webp"
+            "category": "Nominee From Local Society",
+            "members": [
+              {
+                "name": "Mr. RAJHA RAJESWARAN T.A",
+                "role": "Assistant Professor, Department of Civil Engineering",
+                "designation": "Secretary-chennai Centre, ACCE(I) Association of Consulting civil Engineers(India)",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Mr. ARUN RAMASWAMI A",
-            "designation": "Dean, Corporate relations and Higher Studies",
-            "role": "",
-            "image_path": "/static/images/dean_and_associates/mr_arun_ramasamy.webp"
+            "category": "Nominee From Employers",
+            "members": [
+              {
+                "name": "Mr. RAGHURAMAN KRISHNAMOORTHY",
+                "role": "Associate Vice President Cognizant",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Dr. SRINATH S",
-            "designation": "Controller of Examination",
-            "role": "",
-            "image_path": ""
+            "category": "Nominee From Stakeholders",
+            "members": [
+              {
+                "name": "Dr. THIRUVENKADAM S",
+                "role": "Professor/EEE, VIT, Vellore Campus",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. ARUNRAJ M",
+                "role": "Google India, Senior Software Engineer",
+                "designation": "Information Technology 2010 Batch",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. KUGHAN E",
+                "role": "Chargebee, Senior Software Engineer",
+                "designation": "Computer Science and Engineering 2017 Batch",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Dr. VISU P",
-            "designation": "Associate Dean, Accrediations and Ranking",
-            "role": "Professor & Head, Department of Artificial Intelligence and Data Science",
-            "image_path": "/static/images/dean_and_associates/dr_p_visu.webp"
+            "category": "Nominee From Alumni",
+            "members": [
+              {
+                "name": "Mr. ARAVIND RAMESH",
+                "role": "Managing Director, Vetri Pressing Pvt. Limited",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Dr. BASKARA SETHUPATHY S",
-            "designation": "Associate Dean, Research & Development",
-            "role": "Professor & Head, Department of Automobile Engineering",
-            "image_path": "/static/images/dean_and_associates/dr_s_bhaskara_sethupathy.webp"
-          },
-          {
-            "name": "Dr. MURUGESHWARI B",
-            "designation": "",
-            "role": "Professor & Head, Department of Computer Science and Engineering ",
-            "image_path": ""
-          },
-          {
-            "name": "Dr. SURESHKUMAR K",
-            "desgination": "",
-            "role": "Professor & Head, Department of Electrical and Electronics Engineering",
-            "image_path": "/static/images/dean_and_associates/dr_k_suresh_kumar.webp"
-          },
-          {
-            "name": "Dr. BRIJET Z",
-            "designation": "",
-            "role": "Professor & Head, Department of Electronics and Instrumentation Engineering ",
-            "image_path": ""
-          },
-          {
-            "name": "Dr. NIRMALRAJ A",
-            "designation": "",
-            "role": "Professor & Head, Department of Master of Business Administration",
-            "image_path": ""
-          },
-          {
-            "name": "Mr. BASKARAN V",
-            "designation": "",
-            "role": "Head, Department of English",
-            "image_path": ""
-          },
-          {
-            "name": "Dr. MOHAMED SIKKANDER A",
-            "designation": "",
-            "role": "Assoc. Professor & Head, Department of Chemistry",
-            "image_path": ""
-          },
-          {
-            "name": "Dr. RAJESWARAN S",
-            "designation": "",
-            "role": "Professor & Head, Deptartment of Mathematics",
-            "image_path": ""
-          },
-          {
-            "name": "Mr. MUTHIAH M.M",
-            "designation": "",
-            "role": "Head, Department of Tamil",
-            "image_path": ""
+            "category": "Nominee From Students",
+            "members": [
+              {
+                "name": "Ms. NIHARIKA B",
+                "role": "Final Year student, Artificial Intelligence and Data Science",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. KARPAGAVINAYAGAM A.L",
+                "role": "Final Year student, Information Technology",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. RANJANA D",
+                "role": "Final Year student, Electronics and Communication Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. ABINAND P",
+                "role": "Final Year student, Computer Science and Engineering",
+                "designation": "",
+                "image_path": ""
+              },
+              {
+                "name": "Mr. GIFTSON A.S",
+                "role": "Final Year student, Mechanical Engineering",
+                "designation": "",
+                "image_path": ""
+              }
+            ]
           }
         ]
       },
       {
-        "category": "Teachers To Represent In All Levels",
-        "members": [
+        "category": "2026-2027",
+        "member": [
           {
-            "name": "Dr. AROKIA JASWIN M",
-            "role": "Professor, Department of Mechanical Engineering",
-            "designation": "Associate Dean, Academics",
-            "image_path": ""
+            "category": "Chairperson",
+            "members": [
+              {
+                "name": "Dr. SATISH KUMAR S",
+                "designation": "Chairperson",
+                "role": "Principal, Velammal Engineering College",
+                "image_path": "/static/images/principal_data/principal_photo.webp"
+              }
+            ]
           },
           {
-            "name": "Dr. MANJU S",
-            "role": "Assistant Professor, Department of Electronics and Communication Engineering",
-            "designation": "",
-            "image_path": ""
+            "category": "Coordinator",
+            "members": [
+              {
+                "name": "Dr. GUNASUNDARI S",
+                "designation": "Coordinator",
+                "role": "Professor, Department of Computer Science and Engineering",
+                "image_path": "/static/images/profile_photos/005/VEC-005-03-106.webp"
+              }
+            ]
           },
           {
-            "name": "Mr. DAYAKAR C.V",
-            "role": "Assistant Professor, Department of Electronics and Instrumentation Engineering",
-            "designation": "",
-            "image_path": ""
+            "category": "Deans and Department Heads",
+            "members": [
+              {
+                "name": "Dr. JEBAMALAR A",
+                "designation": "Dean, Academics",
+                "role": "Professor & Head, Department of Civil Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_a_jebamalar.webp"
+              },
+              {
+                "name": "Dr. MARY JOANS S",
+                "designation": "Dean, Faculty Development and Welfare",
+                "role": "Professor & Head, Department of Electronics and Communication Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_s_mary_jones.webp"
+              },
+              {
+                "name": "Dr. JEEVAA KATIRAVAN",
+                "designation": "Dean, Planning and Development",
+                "role": "Professor & Head, Department of Information Technology",
+                "image_path": "/static/images/dean_and_associates/dr_jeeva_katiravan.webp"
+              },
+              {
+                "name": "Dr. GANAPATHY SUNDARAM E",
+                "designation": "Dean, Accreditations and Ranking",
+                "role": "Professor & Head, Department of Mechanical Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_e_ganapathy_sundaram.webp"
+              },
+              {
+                "name": "Dr. MANOHARAN P A",
+                "designation": "Dean, Research & Development",
+                "role": "Professor",
+                "image_path": "/static/images/dean_and_associates/dr_manoharan.webp"
+              },
+              {
+                "name": "Dr. SHAHIL KIRUPAVATHY S",
+                "designation": "Dean, Student Development and Welfare",
+                "role": "Professor & Head, Department of Physics",
+                "image_path": "/static/images/dean_and_associates/dr_s_shahil_kirupavathy.webp"
+              },
+              {
+                "name": "Mr. ARUN RAMASWAMI A",
+                "designation": "Dean, Corporate Relations and Higher Studies",
+                "role": "Senior Placement Officer, Velammal Engineering College",
+                "image_path": "/static/images/dean_and_associates/mr_arun_ramasamy.webp"
+              },
+              {
+                "name": "Dr. SRINATH S",
+                "designation": "Controller of Examination",
+                "role": "",
+                "image_path": "/static/images/profile_photos/007/VEC-007-02-165.webp"
+              },
+              {
+                "name": "Dr. VISU P",
+                "designation": "Associate Dean, Accreditations and Ranking",
+                "role": "Professor & Head, Department of Artificial Intelligence and Data Science",
+                "image_path": "/static/images/dean_and_associates/dr_p_visu.webp"
+              },
+              {
+                "name": "Dr. BASKARA SETHUPATHY S",
+                "designation": "Associate Dean, Research & Development",
+                "role": "Professor & Head, Department of Automobile Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_s_bhaskara_sethupathy.webp"
+              },
+              {
+                "name": "Dr. MURUGESHWARI B",
+                "designation": "",
+                "role": "Professor & Head, Department of Computer Science and Engineering",
+                "image_path": "/static/images/profile_photos/005/VEC-005-01-120.webp"
+              },
+              {
+                "name": "Dr. RAJALAKSHMI S",
+                "designation": "Associate Dean, Planning and Development",
+                "role": "Asso Professor, Department of Computer Science and Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_s_rajalakshmi.webp"
+              },
+              {
+                "name": "Dr. SURESHKUMAR K",
+                "designation": "",
+                "role": "Professor & Head, Department of Electrical and Electronics Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_k_suresh_kumar.webp"
+              },
+              {
+                "name": "Dr. VIJAYAN V",
+                "designation": "",
+                "role": "Professor & Head, Department of Electronics and Instrumentation Engineering",
+                "image_path": "/static/images/profile_photos/008/VEC-008-01-730.webp"
+              },
+              {
+                "name": "Dr. SRIKANTH P",
+                "designation": "",
+                "role": "Professor & Head, Department of Master of Business Administration",
+                "image_path": "/static/images/profile_photos/017/VEC-017-01-205.webp"
+              },
+              {
+                "name": "Mr. BASKARAN V",
+                "designation": "",
+                "role": "Head, Department of English",
+                "image_path": "/static/images/profile_photos/010/VEC-010-04-154.webp"
+              },
+              {
+                "name": "Dr. KAVITHA K",
+                "designation": "",
+                "role": "Assistant Professor & Head, Department of Chemistry",
+                "image_path": "/static/images/profile_photos/003/VEC-003-04-088.webp"
+              },
+              {
+                "name": "Dr. RAJESWARAN S",
+                "designation": "",
+                "role": "Professor & Head, Department of Mathematics",
+                "image_path": "/static/images/profile_photos/012/VEC-012-01-096.webp"
+              },
+              {
+                "name": "Mr. MUTHIAH M.M",
+                "designation": "",
+                "role": "Head, Department of Tamil",
+                "image_path": "/static/images/profile_photos/014/VEC-014-01-180.webp"
+              }
+            ]
           },
           {
-            "name": "Dr. GEETHA R",
-            "role": "Assistant Professor, Department of Electrical and Electronics Engineering",
-            "designation": "Associate Dean,Student Development and welfare",
-            "image_path": ""
+            "category": "Senior Teachers",
+            "members": [
+              {
+                "name": "Dr. AROCKIA JASWIN M",
+                "designation": "Associate Dean, Academics",
+                "role": "Professor, Department of Mechanical Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_m_arockia_jaswin.webp"
+              },
+              {
+                "name": "Dr. MANJU S",
+                "designation": "",
+                "role": "Associate Professor, Department of Electronics and Communication Engineering",
+                "image_path": "/static/images/profile_photos/009/VEC-009-03-012.webp"
+              },
+              {
+                "name": "Mr. DAYAKAR C.V",
+                "designation": "",
+                "role": "Assistant Professor, Department of Electronics and Instrumentation Engineering",
+                "image_path": "/static/images/profile_photos/008/VEC-008-04-174.webp"
+              },
+              {
+                "name": "Dr. GEETHA R",
+                "designation": "Associate Dean, Student Development and Welfare",
+                "role": "Assistant Professor, Department of Electrical and Electronics Engineering",
+                "image_path": "/static/images/dean_and_associates/dr_geetha_r.webp"
+              }
+            ]
           },
           {
-            "name": "Dr. RAJALAKSHMI S",
-            "role": "Asso Professor, Department of Computer Science and Engineering",
-            "designation": "Associate Dean, Planning and Development",
-            "image_path": ""
-          }
-        ]
-      },
-      {
-        "category": "Member From Management",
-        "members": [
-          {
-            "name": "Mr. KUMAR R",
-            "role": "AVP(Finance),Velammal Educational Trust",
-            "designation": "",
-            "image_path": ""
-          }
-        ]
-      },
-      {
-        "category": "Nominee From Local Society",
-        "members": [
-          {
-            "name": "Mr. RAJHA RAJESWARAN T.A",
-            "role": "Assistant Professor, Department of Civil Engineering",
-            "designation": "Secretary-chennai Centre, ACCE(I) Association of Consulting civil Engineers(India)",
-            "image_path": ""
-          }
-        ]
-      },
-      {
-        "category": "Nominee From Employers",
-        "members": [
-          {
-            "name": "Mr. RAGHURAMAN KRISHNAMOORTHY",
-            "role": "Associate Vice President Cognizant",
-            "designation": "",
-            "image_path": ""
-          }
-        ]
-      },
-      {
-        "category": "Nominee From Stakeholders",
-        "members": [
-          {
-            "name": "Dr. THIRUVENKADAM S",
-            "role": "Professor/EEE, VIT, Vellore Campus",
-            "designation": "",
-            "image_path": ""
+            "category": "Member From Management",
+            "members": [
+              {
+                "name": "Mr. KUMAR R",
+                "designation": "",
+                "role": "AVP (Finance), Velammal Educational Trust",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Mr. ARUNRAJ M",
-            "role": "Google India, Senior Software Engineer",
-            "designation": "Information Technology 2010 Batch",
-            "image_path": ""
+            "category": "Nominees From Local Society, Student and Alumni",
+            "members": [
+              {
+                "name": "Mr. RAJHA RAJESWARAN T.A",
+                "designation": "Secretary, Chennai Centre, ACCE (I) Association of Consulting Civil Engineers (India)",
+                "role": "Assistant Professor, Department of Civil Engineering, Velammal Engineering College, Chennai",
+                "image_path": "/static/images/profile_photos/004/VEC-004-04-066.webp"
+              },
+              {
+                "name": "BHAVANA M",
+                "designation": "",
+                "role": "III Year Student, Computer Science and Engineering (Cyber Security)",
+                "image_path": ""
+              },
+              {
+                "name": "Ms. AMRUTHA J",
+                "designation": "",
+                "role": "III Year Student, Information Technology",
+                "image_path": ""
+              },
+              {
+                "name": "PRIYANKA M",
+                "designation": "",
+                "role": "III Year Student, Electrical and Electronics Engineering",
+                "image_path": ""
+              },
+              {
+                "name": "KARTHICK M",
+                "designation": "",
+                "role": "III Year Student, Electronics and Communication Engineering",
+                "image_path": ""
+              },
+              {
+                "name": "AMBARESH M",
+                "designation": "",
+                "role": "III Year Student, Automobile Engineering",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. SATHISHKUMAR M",
+                "designation": "Assistant Professor (Selection Grade)",
+                "role": "Department of Mechanical Engineering, Amrita School of Engineering, Chennai",
+                "image_path": ""
+              },
+              {
+                "name": "Ms. KAVITHA G",
+                "designation": "Senior Manager",
+                "role": "Dell Technologies, Chennai",
+                "image_path": ""
+              }
+            ]
           },
           {
-            "name": "Mr. KUGHAN E",
-            "role": "Chargebee, Senior Software Engineer",
-            "designation": "Computer Science and Engineering 2017 Batch",
-            "image_path": ""
-          }
-        ]
-      },
-      {
-        "category": "Nominee From Alumni",
-        "members": [
-          {
-            "name": "Mr. ARAVIND RAMESH",
-            "role": "Managing Director, Vetri Pressing Pvt. Limited",
-            "designation": "",
-            "image_path": ""
-          }
-        ]
-      },
-      {
-        "category": "Nominee From Students",
-        "members": [
-          {
-            "name": "Ms. NIHARIKA B",
-            "role": "Final Year student, Artificial Intelligence and Data Science",
-            "designation": "",
-            "image_path": ""
-          },
-          {
-            "name": "Mr. KARPAGAVINAYAGAM A.L",
-            "role": "Final Year student, Information Technology",
-            "designation": "",
-            "image_path": ""
-          },
-          {
-            "name": "Mr. RANJANA D",
-            "role": "Final Year student, Electronics and Communication Engineering",
-            "designation": "",
-            "image_path": ""
-          },
-          {
-            "name": "Mr. ABINAND P",
-            "role": "Final Year student, Computer Science and Engineering",
-            "designation": "",
-            "image_path": ""
-          },
-          {
-            "name": "Mr. GIFTSON A.S",
-            "role": "Final Year student, Mechanical Engineering",
-            "designation": "",
-            "image_path": ""
+            "category": "Nominees From Employers / Industrialists / Stakeholders",
+            "members": [
+              {
+                "name": "Mr. AADHI",
+                "designation": "Senior Director",
+                "role": "Program & Project Management - Cyber Security, LTIMindTree, Chennai",
+                "image_path": ""
+              },
+              {
+                "name": "Er. EZHIL THALAPATHI R.T",
+                "designation": "Director",
+                "role": "ETA Geospatial and Infrastructure Pvt Ltd, Chennai",
+                "image_path": ""
+              },
+              {
+                "name": "Dr. NANDAKUMAR C",
+                "designation": "Associate Professor",
+                "role": "Department of Production Technology, Madras Institute of Technology, Chennai - 600044",
+                "image_path": ""
+              }
+            ]
           }
         ]
       }
@@ -306,55 +1127,73 @@
         "year": "2020-2021",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_ODD_SEM_2020-2021.pdf",
         "type": "ODD",
-        "conducted_on":"08.06.2020"
+        "conducted_on": "08.06.2020"
       },
       {
         "year": "2020-2021",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_EVEN_SEM_2020-2021.pdf",
         "type": "EVEN",
-        "conducted_on":"05.01.2021"
+        "conducted_on": "05.01.2021"
       },
       {
         "year": "2021-2022",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_ODD_SEM_2021-2022.pdf",
         "type": "ODD",
-        "conducted_on":"27.08.2021"
+        "conducted_on": "27.08.2021"
       },
       {
         "year": "2021-2022",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_EVEN_SEM_2021-2022.pdf",
         "type": "EVEN",
-        "conducted_on":"18.02.2022"
+        "conducted_on": "18.02.2022"
       },
       {
         "year": "2022-2023",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_ODD_SEM_2022-2023.pdf",
         "type": "ODD",
-        "conducted_on":"17.09.2022"
+        "conducted_on": "17.09.2022"
       },
       {
         "year": "2022-2023",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_EVEN_SEM_2022-2023.pdf",
         "type": "EVEN",
-        "conducted_on":"11.02.2023"
+        "conducted_on": "11.02.2023"
       },
       {
         "year": "2023-2024",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_ODD_SEM_2023-2024.pdf",
         "type": "ODD",
-        "conducted_on":"12.08.2023"
+        "conducted_on": "12.08.2023"
       },
       {
         "year": "2023-2024",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_EVEN_SEM_2023-2024.pdf",
         "type": "EVEN",
-        "conducted_on":"24.02.2024"
+        "conducted_on": "24.02.2024"
       },
       {
         "year": "2024-2025",
         "pdf_path": "/static/pdfs/iqac/IQAC_MOM_ODD_SEM_2024-2025.pdf",
         "type": "ODD",
-        "conducted_on":"17.08.2024"
+        "conducted_on": "17.08.2024"
+      },
+      {
+        "year": "2024-2025",
+        "pdf_path": "/static/pdfs/iqac/IQAC_MOM_EVEN_SEM_2024-2025.pdf",
+        "type": "EVEN",
+        "conducted_on": "26.02.2025"
+      },
+      {
+        "year": "2025-2026",
+        "pdf_path": "/static/pdfs/iqac/IQAC_MOM_ODD_SEM_2025-2026.pdf",
+        "type": "ODD",
+        "conducted_on": "08.10.2025"
+      },
+      {
+        "year": "2025-2026",
+        "pdf_path": "/static/pdfs/iqac/IQAC_MOM_EVEN_SEM_2025-2026.pdf",
+        "type": "EVEN",
+        "conducted_on": "14.02.2026"
       }
     ]
   },
@@ -363,7 +1202,10 @@
     "data": [
       {
         "department_name": "B.E. Automobile Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/002/Academic Audit Report AY 2022-23  Final.pdf",
           "/static/pdfs/iqac/aaa/002/Academic Audit AUTO 2023-24 Final Report .pdf"
@@ -371,44 +1213,73 @@
       },
       {
         "department_name": "B.E. Civil Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/004/Academic and Adminstrative Audit Report AY 2022-23.pdf",
-          "/static/pdfs/iqac/aaa/004/Academic and Administrative Audit Report AY 2023-24.pdf"
+          "/static/pdfs/iqac/aaa/004/Academic and Administrative Audit Report AY 2023-24.pdf",
+          "/static/pdfs/iqac/aaa/004/Academic and Administrative Audit Report AY 2024-25.pdf"
         ]
       },
       {
         "department_name": "B.E. Computer Science & Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/005/22-23 signed one.pdf",
-          "/static/pdfs/iqac/aaa/005/Academic and Administrative Audit Report upload.pdf"
+          "/static/pdfs/iqac/aaa/005/Academic and Administrative Audit Report upload.pdf",
+          "/static/pdfs/iqac/aaa/005/Academic and Administrative Audit Report 2024-25.pdf"
         ]
       },
       {
         "department_name": "B.E. Computer Science and Engineering (CYBER SECURITY)",
-        "year": ["2023-2024"],
-        "pdf_path": ["/static/pdfs/iqac/aaa/006/Administrative audit 2023 24.pdf"]
+        "year": [
+          "2023-2024",
+          "2024-2025"
+        ],
+        "pdf_path": [
+          "/static/pdfs/iqac/aaa/006/Administrative audit 2023 24.pdf",
+          "/static/pdfs/iqac/aaa/006/Administrative audit 2024 25.pdf"
+        ]
       },
       {
         "department_name": "B.E. Electronics and Communication Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/009/ECE Academic and Administrative Report _ 22-23.pdf",
-          "/static/pdfs/iqac/aaa/009/ECE Academic and Administrative   Report_23-24.pdf"
+          "/static/pdfs/iqac/aaa/009/ECE Academic and Administrative   Report_23-24.pdf",
+          "/static/pdfs/iqac/aaa/009/ECE Academic and Administrative Report_24-25.pdf"
         ]
       },
       {
         "department_name": "B.E. Electrical & Electronics Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/007/EEE_Academic and Administrative Audit Report -2022-23.pdf",
-          "/static/pdfs/iqac/aaa/007/EEE_Academic Audit and Administrative  Report_2023-24.pdf"
+          "/static/pdfs/iqac/aaa/007/EEE_Academic Audit and Administrative  Report_2023-24.pdf",
+          "/static/pdfs/iqac/aaa/007/EEE_Academic Audit and Administrative Report_2024-25.pdf"
         ]
       },
       {
         "department_name": "B.E. Electronics & Instrumentation Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/008/ACADEMIC AUDIT _ EIE _ 2022 - 2023.pdf",
           "/static/pdfs/iqac/aaa/008/ACADEMIC AND ADMINISTRATIVE AUDIT REPORT _ EIE _ 2023 -2024.pdf"
@@ -416,26 +1287,41 @@
       },
       {
         "department_name": "B.E. Mechancial Engineering",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/013/Mech - Academic_and_Administrative_Audit_Report A.Y.2022-23.pdf",
-          "/static/pdfs/iqac/aaa/013/Mech - Academic_and_Administrative_Audit_Report A.Y.2023-24.pdf"
+          "/static/pdfs/iqac/aaa/013/Mech - Academic_and_Administrative_Audit_Report A.Y.2023-24.pdf",
+          "/static/pdfs/iqac/aaa/013/Mech - Academic_and_Administrative_Audit_Report A.Y.2024-25.pdf"
         ]
       },
       {
         "department_name": "B.Tech. Artificial Intelligence and Data Science",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/001/Academic and Administrative Audit Report -22-23.pdf",
-          "/static/pdfs/iqac/aaa/001/Academic and Administrative Audit Report -23- 24.pdf"
+          "/static/pdfs/iqac/aaa/001/Academic and Administrative Audit Report -23- 24.pdf",
+          "/static/pdfs/iqac/aaa/001/Academic and Administrative Audit Report -24-25.pdf"
         ]
       },
       {
         "department_name": "B.Tech. Information Technology",
-        "year": ["2022-2023", "2023-2024"],
+        "year": [
+          "2022-2023",
+          "2023-2024",
+          "2024-2025"
+        ],
         "pdf_path": [
           "/static/pdfs/iqac/aaa/011/IT - Academic and Administrative Audit Report 22-23.pdf",
-          "/static/pdfs/iqac/aaa/011/IT - Academic and Administrative Audit Report A.Y.2023-24.pdf"
+          "/static/pdfs/iqac/aaa/011/IT - Academic and Administrative Audit Report A.Y.2023-24.pdf",
+          "/static/pdfs/iqac/aaa/011/IT - Academic and Administrative Audit Report A.Y.2024-25.pdf"
         ]
       }
     ]
@@ -470,6 +1356,27 @@
           "/static/images/iqac/24-25_second_meeting/1.webp",
           "/static/images/iqac/24-25_second_meeting/2.webp"
         ]
+      },
+      {
+        "category": "25-26 FIRST MEETING",
+        "image_path": [
+          "/static/images/iqac/25-26_first_meeting/1.webp",
+          "/static/images/iqac/25-26_first_meeting/2.webp"
+        ]
+      },
+      {
+        "category": "25-26 SECOND MEETING",
+        "image_path": [
+          "/static/images/iqac/25-26_second_meeting/1.webp",
+          "/static/images/iqac/25-26_second_meeting/2.webp"
+        ]
+      },
+      {
+        "category": "26-27 FIRST MEETING",
+        "image_path": [
+          "/static/images/iqac/26-27_first_meeting/1.webp",
+          "/static/images/iqac/26-27_first_meeting/2.webp"
+        ]
       }
     ]
   },
@@ -487,28 +1394,51 @@
     "data": [
       {
         "year": "2019-20",
-        "title":["Research- NewGen IEDC","Activity Based Learning"],
+        "title": [
+          "Research- NewGen IEDC",
+          "Activity Based Learning"
+        ],
         "pdf_path": "/static/pdfs/iqac/best_practices_2019-2020.pdf"
       },
       {
         "year": "2020-21",
-        "title":["Teaching Pedagogy","Online Campus Training and  Placement"],
+        "title": [
+          "Teaching Pedagogy",
+          "Online Campus Training and  Placement"
+        ],
         "pdf_path": "/static/pdfs/iqac/best_practices_2020-2021.pdf"
       },
       {
         "year": "2021-22",
-        "title":["Promoting Innovation in Education","Promoting Patent, Entrepreneur, and Start up"],
+        "title": [
+          "Promoting Innovation in Education",
+          "Promoting Patent, Entrepreneur, and Start up"
+        ],
         "pdf_path": "/static/pdfs/iqac/best_practices_2021-2022.pdf"
       },
       {
         "year": "2022-23",
-        "title":["Promoting Innovation on Research & Development","Promoting Outreach Activities in Social service"],
+        "title": [
+          "Promoting Innovation on Research & Development",
+          "Promoting Outreach Activities in Social service"
+        ],
         "pdf_path": "/static/pdfs/iqac/best_practices_2022-2023.pdf"
       },
       {
         "year": "2023-24",
-        "title":["Incubator and Promoting Startup","Institutional Management Software for academics"],
+        "title": [
+          "Incubator and Promoting Startup",
+          "Institutional Management Software for academics"
+        ],
         "pdf_path": "/static/pdfs/iqac/best_practices_2023-2024.pdf"
+      },
+      {
+        "year": "2024-25",
+        "title": [
+          "OBE-Aligned Teaching–Learning Process Using Active Learning Strategies",
+          "Faculty GROWTH Initiative: A Continuous Professional Development Ecosystem"
+        ],
+        "pdf_path": "/static/pdfs/iqac/best_practice_2024-2025.pdf"
       }
     ]
   },
@@ -516,7 +1446,28 @@
     "type": "institutional_distinctiveness",
     "data": [
       {
-        "pdf_path": "/static/pdfs/iqac/VEC-Institutional-Distinctivenss.pdf"
+        "year": "2019-2020",
+        "pdf_path": "/static/pdfs/iqac/institutional_distinctiveness/2019-2020.pdf"
+      },
+      {
+        "year": "2020-2021",
+        "pdf_path": "/static/pdfs/iqac/institutional_distinctiveness/2020-2021.pdf"
+      },
+      {
+        "year": "2021-2022",
+        "pdf_path": "/static/pdfs/iqac/institutional_distinctiveness/2021-2022.pdf"
+      },
+      {
+        "year": "2022-2023",
+        "pdf_path": "/static/pdfs/iqac/institutional_distinctiveness/2022-2023.pdf"
+      },
+      {
+        "year": "2023-2024",
+        "pdf_path": "/static/pdfs/iqac/institutional_distinctiveness/2023-2024.pdf"
+      },
+      {
+        "year": "2024-2025",
+        "pdf_path": "/static/pdfs/iqac/institutional_distinctiveness/2024-2025.pdf"
       }
     ]
   },
