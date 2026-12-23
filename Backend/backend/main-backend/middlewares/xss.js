@@ -19,9 +19,13 @@ module.exports = function xssSanitizer(req, res, next) {
     req.body = sanitizeObject(req.body);
   }
 
-  if (req.query) {
-    req.query = sanitizeObject(req.query);
-  }
+  // Express 5 reparses query on each read. Keep the sanitized result for downstream middleware.
+  Object.defineProperty(req, 'query', {
+    value: sanitizeObject(req.query),
+    configurable: true,
+    enumerable: true,
+    writable: true,
+  });
 
   if (req.params) {
     req.params = sanitizeObject(req.params);

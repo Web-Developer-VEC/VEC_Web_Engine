@@ -24,7 +24,13 @@ app.use(compression());
 app.use(helmet);
 //app.use(cors);
 // Middleware
+app.set('query parser', 'extended');
 app.use(express.json());
+app.use((req, res, next) => {
+  // Express 5 leaves unparsed bodies undefined. Controllers expect an object.
+  req.body ??= {};
+  next();
+});
 // Start scheduled task (reset daily counters at midnight)
 scheduleResetCounters();
 scheduleMongoHealthCheck();
