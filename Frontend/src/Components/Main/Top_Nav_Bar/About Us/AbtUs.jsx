@@ -68,7 +68,7 @@ const AbtUs = ({ theme, toggle }) => {
     const secSub = "An Autonomous Institution";
     const secCnt = "We stand for innovation, with our diverse community of scholars and engineers dedicated to making a positive impact at local, national, and global levels.";
 
-    const BASE_URL = process.env.REACT_APP_BASE_URL;
+    const BASE_URL = import.meta.env.VITE_BASE_URL;
     const UrlParser = (path) => {
         return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
     };

@@ -3,7 +3,7 @@ import "./igauge.css";
 import LoadComp from "../../LoadComp";
 
 export default function IQGauge({ data }) {
-  const BASE_URL = process.env.REACT_APP_BASE_URL;
+  const BASE_URL = import.meta.env.VITE_BASE_URL;
 
   const UrlParser = (path) => {
     let paths

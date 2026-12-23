@@ -10,7 +10,7 @@ const CurriculumPage = ({ data }) => {
   const curriculum =
     data?.find((item) => item.category === "curriculum")?.content || [];
 
-  const BASE_URL = process.env.REACT_APP_BASE_URL;
+  const BASE_URL = import.meta.env.VITE_BASE_URL;
 
   const UrlParser = (path) => {
     if (!path) return "#";

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Lottie from 'react-lottie-player';
-import './ContactIcon.css'; 
+import './ContactIcon.css';
+import callAnim from '../../Assets/Call.json';
 
 const ContactIcon = ({ data }) => {
     const [showPopup, setShowPopup] = useState(false);
@@ -51,7 +52,7 @@ const ContactIcon = ({ data }) => {
             <div onClick={handleClick}> {/* Click event added here */}
                 <Lottie
                   loop
-                  animationData={require('../../Assets/Call.json')}
+                  animationData={callAnim}
                   play
                   style={{ width: 80, height: 80 }} // Add cursor pointer for better UX
                 />

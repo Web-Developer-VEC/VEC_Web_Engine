@@ -2,7 +2,6 @@
   "name": "landing",
   "version": "0.1.0",
   "private": true,
-  "proxy": "http://localhost:5000",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^6.7.2",
     "@fortawesome/fontawesome-svg-core": "^6.7.2",
@@ -12,11 +11,10 @@
     "@fortawesome/react-fontawesome": "^0.2.2",
     "@heroicons/react": "^2.1.5",
     "@react-three/drei": "^10.0.5",
-    "@react-three/fiber": "^8.18.0",
-    "@tailwindcss/vite": "^4.0.6",
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
+    "@react-three/fiber": "^9.0.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@testing-library/user-event": "^14.6.0",
     "assert": "^2.1.0",
     "axios": "^1.7.9",
     "bootstrap": "^5.3.3",
@@ -26,17 +24,17 @@
     "framer-motion": "^11.16.0",
     "https-browserify": "^1.0.0",
     "jspdf": "^3.0.0",
-    "jspdf-autotable": "^3.8.4",
+    "jspdf-autotable": "^5.0.2",
     "landing": "file:",
     "lucide-react": "^0.469.0",
     "mimic-fn": "^4.0.0",
     "primeicons": "^7.0.0",
     "primereact": "^10.9.1",
-    "react": "^18.3.1",
+    "react": "^19.0.0",
     "react-bootstrap": "^2.10.4",
     "react-calendar": "^5.1.0",
     "react-csv": "^2.2.2",
-    "react-dom": "^18.3.1",
+    "react-dom": "^19.0.0",
     "react-helmet": "^6.1.0",
     "react-icons": "^5.5.0",
     "react-intersection-observer": "^9.14.1",
@@ -45,7 +43,6 @@
     "react-qr-barcode-scanner": "^1.0.4",
     "react-responsive-carousel": "^3.2.23",
     "react-router-dom": "^7.2.0",
-    "react-scripts": "^5.0.1",
     "react-slick": "^0.30.3",
     "react-tilt": "^1.0.2",
     "react-transition-group": "^4.4.5",
@@ -68,32 +65,21 @@
     "xlsx": "^0.18.5"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
     "ajv": "^8.17.1",
     "tailwindcss": "^3.4.17",
-    "typescript": "^5.8.2"
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  },
+  "overrides": {
+    "react": "$react",
+    "react-dom": "$react-dom",
+    "@types/react": "^19.1.1"
   }
 }

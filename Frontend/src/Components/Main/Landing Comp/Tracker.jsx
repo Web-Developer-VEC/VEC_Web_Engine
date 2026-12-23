@@ -2,6 +2,10 @@ import React, {useState, useEffect, useRef} from 'react';
 import axios from "axios";
 import Lottie from 'react-lottie-player';
 import './Tracker.css';
+import activeLearnersAnim from '../../Assets/Active Learners.json';
+import hikeAnim from '../../Assets/hike.json';
+import hiringPartnersAnim from '../../Assets/Hiring Partners.json';
+import salaryAnim from '../../Assets/salary.json';
 
 const StatsGrid = ({ data }) => {
     const [isVisible, setIsVisible] = useState(false);
@@ -83,7 +87,7 @@ const StatsGrid = ({ data }) => {
                     <div className="stat-item basis-1/2 lg:basis-1/4 lg:px-2">
                         <Lottie className="mx-auto"
                             loop
-                            animationData={require('../../Assets/Active Learners.json')}
+                            animationData={activeLearnersAnim}
                             play
                             style={{width: 140, height: 185}}
                         />
@@ -93,7 +97,7 @@ const StatsGrid = ({ data }) => {
                     <div className="stat-item basis-1/2 lg:basis-1/4">
                         <Lottie className="mx-auto"
                             loop
-                            animationData={require('../../Assets/hike.json')}
+                            animationData={hikeAnim}
                             play
                             style={{width: 140, height:192}}
                         />
@@ -104,7 +108,7 @@ const StatsGrid = ({ data }) => {
                     <div className="stat-item basis-1/2 lg:basis-1/4">
                         <Lottie className="mx-auto"
                             loop
-                            animationData={require('../../Assets/Hiring Partners.json')}
+                            animationData={hiringPartnersAnim}
                             play
                             style={{width: 140, height: 192}}
                         />
@@ -114,7 +118,7 @@ const StatsGrid = ({ data }) => {
                     <div className="stat-item basis-1/2 lg:basis-1/4">
                         <Lottie className="mx-auto" 
                             loop
-                            animationData={require('../../Assets/salary.json')}
+                            animationData={salaryAnim}
                             play
                             style={{width: 140, height: 210}}
                         />

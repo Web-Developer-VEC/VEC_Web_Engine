@@ -12,7 +12,7 @@ import LoadComp from "../../LoadComp";
 import { useNavigate } from "react-router";
 
 
-const BASE_URL = process.env.REACT_APP_BASE_URL;
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const UrlParser = (path) => {
   return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
@@ -108,7 +108,7 @@ const YRC = ({toggle,theme}) => {
     const [isAutoPlay, setIsAutoPlay] = useState(true);
     const intervalRef = useRef(null);
 
-    const BASE_URL = process.env.REACT_APP_BASE_URL;
+    const BASE_URL = import.meta.env.VITE_BASE_URL;
 
     const UrlParser = (path) => {
       return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
@@ -316,7 +316,7 @@ const YRC = ({toggle,theme}) => {
   };
 
   function YRCCoord({ data }) {
-    const BASE_URL = process.env.REACT_APP_BASE_URL;
+    const BASE_URL = import.meta.env.VITE_BASE_URL;
 
     const UrlParser = (path) => {
       return path?.startsWith("http") ? path : `${BASE_URL}${path}`;

@@ -6,7 +6,7 @@ import LoadComp from "../../../LoadComp";
 import { X } from "lucide-react";
 import Activitiestile from "./activitiestile";
 
-const BASE_URL = process.env.REACT_APP_BASE_URL;
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const UrlParser = (path) => {
   if (Array.isArray(path)) path = path[0];

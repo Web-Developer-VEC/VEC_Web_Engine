@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import {BarChart, ClipboardList, GraduationCap, Search, Filter, Check, X, Footprints, Download } from 'lucide-react';
-import { Home, Walk } from "lucide-react";
+import { Home } from "lucide-react";
 import HostelSidebar from '../HostelSidebar';
 import './Hostelstudents.css';
 import axios from 'axios';
@@ -29,7 +29,7 @@ function Hostelstudents() {
   const [editingRoomStates, setEditingRoomStates] = useState({});
   const [tempRoomNumbers, setTempRoomNumbers] = useState({});  
   
-  const BASE_URL = process.env.REACT_APP_BASE_URL;
+  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
   const UrlParser = (path) => {
     return path?.startsWith("http") ? path : `${BASE_URL}${path}`;

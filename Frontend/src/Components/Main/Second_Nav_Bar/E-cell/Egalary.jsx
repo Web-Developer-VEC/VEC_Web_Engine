@@ -5,7 +5,7 @@ import LoadComp from "../../LoadComp";
 export default function Gall({gallery}) {
 
 
-const BASE_URL = process.env.REACT_APP_BASE_URL;
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const UrlParser = (path) => {
   if (typeof path !== "string") return ""; // or a fallback placeholder image

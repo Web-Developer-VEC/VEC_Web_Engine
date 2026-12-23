@@ -7,7 +7,7 @@ import LoadComp from "../../LoadComp";
 import { useNavigate } from "react-router";
 
 
-const BASE_URL = process.env.REACT_APP_BASE_URL;
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const UrlParser = (path) => {
     // Return empty string if path is not a string
@@ -30,7 +30,7 @@ const IQAC = ({ toggle , theme }) => {
         "Objectives": <IqaObj/>,
         "Coordinator": <IqaCor/>,
         "Members": <IqaMem/>,
-        "Minutes of Meetings": <IqaMet/>,
+        // "Minutes of Meetings": <IqaMet/>, // Temporarily hidden
         "Academic and Administrative Audit": <IqaAud/>,
         "Gallery": <IqaGal/>,
         "Strategic Development Plan": <IqaDev/>,

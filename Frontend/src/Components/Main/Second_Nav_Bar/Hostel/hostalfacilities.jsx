@@ -4,7 +4,7 @@ import "./hostelfacilities.css";
 import LoadComp from "../../LoadComp";
 
 export default function HostelFacilities({ hostelData }) {
-  const BASE_URL = process.env.REACT_APP_BASE_URL;
+  const BASE_URL = import.meta.env.VITE_BASE_URL;
 
   const UrlParser = (path) => {
     return encodeURI(path?.startsWith("http") ? path : `${BASE_URL}${path}`);

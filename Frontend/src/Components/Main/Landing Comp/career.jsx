@@ -16,7 +16,7 @@ function Career() {
   const formUrl =
     "https://docs.google.com/forms/d/e/1FAIpQLSdzOYGuOJVllSmrlYQN9rXvCpB7meQYfv6VYS2QDTLV1cIQSw/viewform";
 
-  const BASE_URL = (process.env.REACT_APP_BASE_URL || "").replace(/\/+$/, "");
+  const BASE_URL = (import.meta.env.VITE_BASE_URL || "").replace(/\/+$/, "");
   const UrlParser = (path) => {
     if (!path) return "#";
     if (path.startsWith("http://") || path.startsWith("https://")) {

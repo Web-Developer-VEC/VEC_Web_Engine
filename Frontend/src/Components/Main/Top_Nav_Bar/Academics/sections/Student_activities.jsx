@@ -9,7 +9,7 @@ const ImageCarousel = ({ data }) => {
   const student_achievements_content = data?.find((item) => item.category === "student_achievements_content")?.content || [];
   const student_achievements_details = data?.find((item) => item.category === "student_achievements_details")?.images || [];
 
-  const BASE_URL = process.env.REACT_APP_BASE_URL;
+  const BASE_URL = import.meta.env.VITE_BASE_URL;
 
   const UrlParser = (path) => {
     return path?.startsWith("http") ? path : `${BASE_URL}${path}`;

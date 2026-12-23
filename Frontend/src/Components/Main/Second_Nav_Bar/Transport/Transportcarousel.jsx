@@ -30,7 +30,7 @@ const TransportCarousel = ({ items,loading }) => {
   if (!imageList.length) return <div>No transport images found.</div>;
   
   const UrlParser = (path) => {
-  const BASE_URL = process.env.REACT_APP_BASE_URL || "";
+  const BASE_URL = import.meta.env.VITE_BASE_URL || "";
   if (typeof path !== "string") return "";
   return path.startsWith("http") ? path : `${BASE_URL}${path}`;
 };

@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Lottie from "react-lottie-player";
 import axios from "axios";
 import "./ChatPopup.css";
+import chatbotAnim from "../../Assets/Chatbot.json";
 import { p } from "framer-motion/m";
 
 function ChatPopup() {
@@ -153,7 +154,7 @@ const clearChat = () => {
     <div>
       {/* Chat Icon */}
       <div className="chat-icon bg-prim border-1 dark:border-prim border-text" onClick={toggleChat}>
-        <Lottie loop animationData={require("../../Assets/Chatbot.json")} play />
+        <Lottie loop animationData={chatbotAnim} play />
       </div>
 
       {/* Chat Popup */}

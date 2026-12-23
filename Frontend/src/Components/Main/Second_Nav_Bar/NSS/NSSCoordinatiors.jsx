@@ -3,7 +3,7 @@ import "./NSSCoordinators.css";
 import LoadComp from "../../LoadComp";
 
 const Coordinators = ({data}) => {
-  const BASE_URL = process.env.REACT_APP_BASE_URL;
+  const BASE_URL = import.meta.env.VITE_BASE_URL;
 
   const parseUrl = (path) => {
     return path?.startsWith("http") ? path : `${BASE_URL}${path}`;

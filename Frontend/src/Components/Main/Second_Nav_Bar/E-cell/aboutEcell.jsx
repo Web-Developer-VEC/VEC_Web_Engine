@@ -6,7 +6,7 @@ import Banner from "../../Banner";
 import Home from "./Ehome.jsx";
 import COMMITE from "./Ecommite.jsx";
 import Gall from "./Egalary.jsx";
-import style from "./Egalary.css";
+import "./Egalary.css";
 import EnterpreN from "./Enterpreneur.jsx";
 import Activ from "./Eactivity.jsx";
 import axios from "axios";

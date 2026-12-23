@@ -4,7 +4,7 @@ import LoadComp from "../../LoadComp";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBook } from "@fortawesome/free-solid-svg-icons";
 
-const BASE_URL = process.env.REACT_APP_BASE_URL;
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 const UrlParser = (path) => {
   return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
