@@ -1,14 +1,9 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useState } from "react";
 import './pedagogy.css';
 
 const Pedagogy = ({ data }) => {
   const [activeYear, setActiveYear] = useState(null);
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const pedagogyCategory = data.find(
     (item) => item.category === "Pedagogy Initiatives"
   );

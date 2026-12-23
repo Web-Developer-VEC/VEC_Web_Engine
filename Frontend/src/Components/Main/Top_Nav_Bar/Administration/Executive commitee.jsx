@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import axios from "axios";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -66,12 +67,6 @@ const ExecutiveCommittee = ({theme, toggle}) => {
     internship_cell: faUsers,
   };
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   useEffect(() => {
     const fetchData = async () => {
       try {
@@ -133,7 +128,7 @@ const ExecutiveCommittee = ({theme, toggle}) => {
   return (
     <>
  <Banner toggle={toggle} theme={theme}
-  backgroundImage="./Banners/administrationbanner.webp"
+  backgroundImage="/Banners/administrationbanner.webp"
   headerText="Administrative Committees"
   subHeaderText="Leading the way to success with visionary strategies, collaborative efforts, and decisive action."
 />

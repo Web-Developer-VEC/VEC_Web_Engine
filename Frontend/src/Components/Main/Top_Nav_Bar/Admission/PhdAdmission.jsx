@@ -35,7 +35,7 @@ if (!isOnline) {
   return (
     <>
       <Banner toggle={toggle} theme={theme}
-        backgroundImage="./Banners/admissionbanner.webp"
+        backgroundImage="/Banners/admissionbanner.webp"
         headerText="Phd admission"
         subHeaderText="Empowering the next generation of leaders through access to world-class education and opportunities."
       />

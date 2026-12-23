@@ -1,11 +1,7 @@
+import UrlParser from "../../../../mediaUrl";
 import LoadComp from "../../LoadComp";
 
 function FacilityCard({ image_path, name }) {
-     const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
   return (
     <div className="bg-prim dark:bg-black rounded-lg shadow hover:shadow-lg overflow-hidden transition-shadow">
       <img src={UrlParser(image_path)} alt={name} className="w-full h-48 object-cover" />

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import { useState } from "react";
 import './newsletter.css';
 import LoadComp from "../../../LoadComp";
@@ -15,12 +16,6 @@ export default function Newsletter({ data }) {
 
   // Get newsletter content
   const newsletter = data?.find((item) => item.category === "newsletter")?.content || [];
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   // Group PDFs by year and flatten arrays
   const groupedByYear = newsletter.reduce((acc, item) => {

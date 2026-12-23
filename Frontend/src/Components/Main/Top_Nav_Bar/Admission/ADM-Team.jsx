@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import Banner from "../../Banner";
@@ -77,9 +78,6 @@ export default function ADMteam({ theme, toggle }) {
    const navigate = useNavigate();
  
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-  const UrlParser = (path) => (path?.startsWith("http") ? path : `${BASE_URL}${path}`);
-
   useEffect(() => {
     const fetchData = async () => {
       try {
@@ -128,7 +126,7 @@ export default function ADMteam({ theme, toggle }) {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/administrationbanner.webp"
+        backgroundImage="/Banners/administrationbanner.webp"
         headerText="Admission team"
         subHeaderText="Driving organizational excellence through strategic leadership and seamless coordination."
       />

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import Banner from '../../Banner';
@@ -53,16 +54,10 @@ const NewTrust = ({theme, toggle}) => {
       );
   }
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   return (
     <>
       <Banner toggle={toggle} theme={theme}
-        backgroundImage="./Banners/aboutvec.webp"
+        backgroundImage="/Banners/aboutvec.webp"
         headerText="Velammal Educational Trust"
         subHeaderText=" Transforming dreams into reality through a strong foundation of learning, leadership, and innovation."
       />

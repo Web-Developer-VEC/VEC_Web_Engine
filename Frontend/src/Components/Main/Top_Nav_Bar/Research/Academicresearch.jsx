@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import { useEffect, useState } from "react";
 import "./Academicresearch.css";
 import Banner from "../../Banner";
@@ -7,12 +8,6 @@ import { useNavigate } from "react-router";
 export default function Consultancy({ theme, toggle }) {
   const [acadamicRes, setAcadamicRes] = useState(null);
   const navigate = useNavigate();
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchData = async () => {
@@ -48,7 +43,7 @@ export default function Consultancy({ theme, toggle }) {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/researchbanner.webp"
+        backgroundImage="/Banners/researchbanner.webp"
         headerText="Academic Research"
         subHeaderText="Enrich Your Knowledge"
       />

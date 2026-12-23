@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import { useEffect, useState } from "react";
 import "./Other-Facilities.css";
 import Banner from "../../Banner";
@@ -11,12 +12,6 @@ export default function OtherFacilities({ theme, toggle }) {
   const [isOnline, setIsOnline] = useState(navigator.onLine);
   const [otherFacilities, setOtherFacilities] = useState(null);
   const navigate = useNavigate();
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const getSafe = (value, index) => {
     return Array.isArray(value) ? value[index] || value[0] : value;
@@ -102,7 +97,7 @@ export default function OtherFacilities({ theme, toggle }) {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/Others.webp"
+        backgroundImage="/Banners/Others.webp"
         headerText="OTHER FACILITIES"
         subHeaderText="Fostering excellence in social service and community well-being."
       />

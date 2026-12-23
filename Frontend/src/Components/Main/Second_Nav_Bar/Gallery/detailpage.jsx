@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import LoadComp from "../../LoadComp";
@@ -10,12 +11,6 @@ export default function Gallerydetails() {
   const location = useLocation();
   const [imagePaths, setImagePaths] = useState([]);
   const [links, setLinks] = useState(null);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     if (location.state && location.state.imagespath) {

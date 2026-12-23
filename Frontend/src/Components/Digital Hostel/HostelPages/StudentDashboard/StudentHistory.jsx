@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from 'react';
 import './StudentHistory.css';
 import { X, History, Download, Calendar, MapPin, FileText, LogOut, LogIn, CheckCircle, Clock, AlertCircle } from 'lucide-react';
@@ -11,12 +12,6 @@ const StudentHistory = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const navigate = useNavigate();
 

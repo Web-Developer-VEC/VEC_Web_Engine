@@ -86,7 +86,7 @@ useEffect(() => {
   return (
     <>
           <Banner toggle={toggle} theme={theme}
-        backgroundImage="./Banners/Hostel.webp"
+        backgroundImage="/Banners/Hostel.webp"
         headerText="VEC Hostel"
         subHeaderText="A home away from home, where comfort meets community and learning thrives in a peaceful, secure environment"
         />

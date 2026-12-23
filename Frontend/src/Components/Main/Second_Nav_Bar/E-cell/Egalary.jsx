@@ -1,16 +1,10 @@
+import UrlParser from "../../../../mediaUrl";
 import React from "react";
 import "./Egalary.css";
 import LoadComp from "../../LoadComp";
 
 export default function Gall({gallery}) {
 
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  if (typeof path !== "string") return ""; // or a fallback placeholder image
-  return path.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 
 if (!Array.isArray(gallery?.image_path)) {

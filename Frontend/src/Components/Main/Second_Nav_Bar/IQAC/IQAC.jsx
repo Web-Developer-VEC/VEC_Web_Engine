@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, {useEffect, useState, useRef} from "react";
 import "./IQAC.css";
 import Banner from "../../Banner";
@@ -6,18 +7,6 @@ import SideNav from "../SideNav";
 import LoadComp from "../../LoadComp";
 import { useNavigate } from "react-router";
 
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-    // Return empty string if path is not a string
-    if (typeof path !== 'string') return '';
-    
-    // Handle cases where path might be empty or undefined
-    if (!path) return '';
-    
-    return path.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const IQAC = ({ toggle , theme }) => {
     const [selectedCategory, setSelectedCategory] = useState("OVERALL");
@@ -133,7 +122,7 @@ const IQAC = ({ toggle , theme }) => {
                         {coordinator && (
                             <div className="coordinator-card ">
                                 <div className="coordinator-image-container w-500px h-auto">
-                                    <img src={UrlParser(coordinator.image) || "/placeholder.svg"} alt={coordinator.name}
+                                    <img src={UrlParser(coordinator.image) || "/placeholder.webp"} alt={coordinator.name}
                                         className="coordinator-image"/>
                                 </div>
                                 <div className="coordinator-details w-full">
@@ -751,7 +740,7 @@ function IqaMem() {
         <>
             <Banner
                 toggle={toggle} theme={theme}
-                backgroundImage="./Banners/IQAC_Banner.webp"
+                backgroundImage="/Banners/IQAC_Banner.webp"
                 headerText="IQAC"
                 subHeaderText="IQAC"
             />

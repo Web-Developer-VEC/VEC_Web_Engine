@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import { React, useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import Banner from "../../Banner";
@@ -11,10 +12,6 @@ const AbtYear = ({ toggle, theme }) => {
   const [aboutYearData, setAboutYearData] = useState([]);
 
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
     
   useEffect(() => {
     const fetchData = async () => {
@@ -89,7 +86,7 @@ const AbtYear = ({ toggle, theme }) => {
       <Banner
         theme={theme}
         toggle={toggle}
-        backgroundImage="./Banners/aboutvec.webp"
+        backgroundImage="/Banners/aboutvec.webp"
         headerText="AISHE"
         subHeaderText="A center for academic excellence and innovation, nurturing minds to create a brighter future through education and empowerment."
       />

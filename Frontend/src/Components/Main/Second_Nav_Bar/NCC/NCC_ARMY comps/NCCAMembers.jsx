@@ -1,3 +1,4 @@
+import parseUrl from "../../../../../mediaUrl";
 import React from "react";
 import "./NCCAMenbers.css";
 import { useEffect } from "react";
@@ -6,11 +7,6 @@ import { useState } from "react";
 import LoadComp from "../../../LoadComp";
 
 const NCCAMembers = ({data}) => {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const parseUrl = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
   let stud = [];
   let coor = null;
   if (Array.isArray(data) && data.length >= 2) {

@@ -78,7 +78,7 @@ const NSS = ({ toggle, theme}) => {
   return (
     <main>
       <Banner
-        backgroundImage="./Banners/NSS.webp"
+        backgroundImage="/Banners/NSS.webp"
         headerText="NATIONAL SERVICE SCHEME (NSS)"
         subHeaderText="NOT ME BUT YOU."
         toggle={toggle} theme={theme}

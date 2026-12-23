@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
@@ -5,13 +6,6 @@ import "./Activities.css";
 import LoadComp from "../../../LoadComp";
 import { X } from "lucide-react";
 import Activitiestile from "./activitiestile";
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  if (Array.isArray(path)) path = path[0];
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const Activities = ({ data }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -113,7 +107,7 @@ const Activities = ({ data }) => {
               <X />
             </span>
             <img
-              src={UrlParser(selectedEvent?.image_path) || "./placeholder.webp"}
+              src={UrlParser(selectedEvent?.image_path) || "/placeholder.webp"}
               alt="Event"
               className="modal-image"
             />
@@ -167,7 +161,7 @@ const AnimatedCard = ({ event, handleViewMore }) => {
       animate={controls}
     >
       <img
-        src={UrlParser(event.image_path) || "./placeholder.webp"}
+        src={UrlParser(event.image_path) || "/placeholder.webp"}
         alt="Event"
         className="card-image"
       />

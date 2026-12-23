@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import "./Regulation.css";
 import axios from "axios";
@@ -12,12 +13,6 @@ const REGULATION = ({ theme, toggle }) => {
   const [isLoading, setLoading] = useState(true);
   const navigate = useNavigate();
   
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   useEffect(() => {
     const fetchData = async () => {
       try {
@@ -66,7 +61,7 @@ if (!isOnline) {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/examsbanner.webp"
+        backgroundImage="/Banners/examsbanner.webp"
         headerText="Regulations"
         subHeaderText="Establishing clear guidelines to foster transparency, compliance, and organizational integrity."
       />

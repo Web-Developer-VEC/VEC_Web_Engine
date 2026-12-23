@@ -99,7 +99,7 @@ const LibraryLayout = ({toggle, theme}) => {
   return (
     <>
   <Banner theme={theme} toggle={toggle}
-    backgroundImage={"./Banners/Vid_banner/Lib.mp4"}
+    backgroundImage={"/Banners/Vid_banner/Lib.mp4"}
     headerText="Library"
     subHeaderText="A sanctuary for learning, discovery, and endless possibilities"
     isVideo = {true}

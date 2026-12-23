@@ -1,14 +1,9 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import "./nirf.css";
 import LoadComp from "../../LoadComp";
 
 const NIRF = ({ data }) => {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const [isOnline, setIsOnline] = useState(navigator.onLine);
 
   useEffect(() => {

@@ -1,10 +1,5 @@
+import UrlParser from "../../../../mediaUrl";
 import React from "react";
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const PdfOpener = ({ pdfRoute }) => {
   const openPdf = () => {

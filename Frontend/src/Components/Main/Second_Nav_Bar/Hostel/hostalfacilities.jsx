@@ -1,15 +1,10 @@
+import UrlParser from "../../../../mediaUrl";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import "./hostelfacilities.css";
 import LoadComp from "../../LoadComp";
 
 export default function HostelFacilities({ hostelData }) {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return encodeURI(path?.startsWith("http") ? path : `${BASE_URL}${path}`);
-  };
-
   const [expandedId, setExpandedId] = useState(null);
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
   const [hoveredId, setHoveredId] = useState(null);

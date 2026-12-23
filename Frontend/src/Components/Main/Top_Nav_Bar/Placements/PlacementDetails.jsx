@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from 'react';
 import axios from "axios";
 import './PlacementDetails.css';
@@ -13,11 +14,6 @@ export const PlacementDetails = ({ theme, toggle }) => {
     const [isOnline, setIsOnline] = useState(navigator.onLine);
     const navigate = useNavigate();
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
     
     useEffect(() => {
         const fetchData = async () => {
@@ -76,7 +72,7 @@ export const PlacementDetails = ({ theme, toggle }) => {
             <Banner
                 theme={theme}
                 toggle={toggle}
-                backgroundImage="./Banners/placementbanner.webp"
+                backgroundImage="/Banners/placementbanner.webp"
                 headerText="Placement Details"
                 subHeaderText="Providing essential placement information and resources to guide students toward successful careers."
             />

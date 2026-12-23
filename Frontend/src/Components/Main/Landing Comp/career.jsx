@@ -1,3 +1,4 @@
+import mediaUrl from "../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
@@ -16,16 +17,7 @@ function Career() {
   const formUrl =
     "https://docs.google.com/forms/d/e/1FAIpQLSdzOYGuOJVllSmrlYQN9rXvCpB7meQYfv6VYS2QDTLV1cIQSw/viewform";
 
-  const BASE_URL = (import.meta.env.VITE_BASE_URL || "").replace(/\/+$/, "");
-  const UrlParser = (path) => {
-    if (!path) return "#";
-    if (path.startsWith("http://") || path.startsWith("https://")) {
-      return encodeURI(path);
-    }
-    const cleanPath = path.startsWith("/") ? path : `/${path}`;
-    return encodeURI(`${BASE_URL}${cleanPath}`);
-  };
-
+  const UrlParser = (path) => mediaUrl(path) || "#";
   useEffect(() => {
     const fetchCareers = async () => {
       try {
@@ -121,7 +113,7 @@ function Career() {
   return (
     <div className="min-h-screen bg-white dark:bg-drkp text-gray-800 dark:text-drkt font-poppi transition-colors duration-300">
       <Banner
-        backgroundImage="./Banners/aboutvec.webp"
+        backgroundImage="/Banners/aboutvec.webp"
         headerText="Careers"
         subHeaderText="Velammal Engineering College"
       />

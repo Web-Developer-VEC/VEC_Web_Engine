@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState,useEffect,useCallback} from "react";
 import Banner from "../../Banner";
 import "./Alumni.css";
@@ -8,12 +9,6 @@ import { useNavigate } from "react-router";
 
 
 const Alumni = ({ theme, toggle }) => {
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   // State for flipbook functionality
   const [currentPage, setCurrentPage] = useState(0);

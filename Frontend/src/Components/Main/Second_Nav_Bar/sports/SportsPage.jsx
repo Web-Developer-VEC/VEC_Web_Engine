@@ -138,7 +138,7 @@ const SportsPage = ({theme, toggle}) => {
     return (
         <div className=''>
             <Banner theme={theme} toggle={toggle}
-                backgroundImage="./Banners/Vid_banner/Sports_Video_Banner.mp4"
+                backgroundImage="/Banners/Vid_banner/Sports_Video_Banner.mp4"
                 headerText="Physical Education Department"
                 subHeaderText="Fostering excellence in sports, fitness, and holistic development for students."
                 isVideo = {true}

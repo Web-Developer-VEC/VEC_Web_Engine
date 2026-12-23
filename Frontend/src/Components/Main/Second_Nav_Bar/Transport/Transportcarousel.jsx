@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -29,12 +30,6 @@ const TransportCarousel = ({ items,loading }) => {
   if (loading) return <div>Loading...</div>;
   if (!imageList.length) return <div>No transport images found.</div>;
   
-  const UrlParser = (path) => {
-  const BASE_URL = import.meta.env.VITE_BASE_URL || "";
-  if (typeof path !== "string") return "";
-  return path.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
-
   // useEffect(() => {
   //   const interval = setInterval(() => {
   //     showNextItem();

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import './Orgainzation_chart.css'; // Ensure the CSS file includes necessary styles
 import Banner from "../../Banner";
@@ -58,16 +59,10 @@ if (!isOnline) {
     );
 }
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
     return (
       <>
         <Banner toggle={toggle} theme={theme}
-          backgroundImage="./Banners/administrationbanner.webp"
+          backgroundImage="/Banners/administrationbanner.webp"
           headerText="Organization Chart"
           subHeaderText="A clear framework for success, aligning teams and leaders toward shared goals and growth."
         />

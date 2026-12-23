@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import './Management.css';
 import Banner from "../../Banner";
@@ -54,18 +55,12 @@ function Management({ theme, toggle }) {
       );
   }
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   return (
     <>
       <Banner 
         toggle={toggle} 
         theme={theme}
-        backgroundImage="./Banners/aboutvec.webp"
+        backgroundImage="/Banners/aboutvec.webp"
         headerText="Management"
         subHeaderText="Leading with vision, fostering innovation, and inspiring integrity at every step."
       />

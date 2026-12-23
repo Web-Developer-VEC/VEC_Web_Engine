@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from 'react';
 import { Send, Info, Check } from 'lucide-react';
 import './Studentprofile.css';
@@ -11,12 +12,6 @@ function Studentprofile() {
   const [formData, setFormData] = useState(null);
   const [initialFormData, setInitialFormData] = useState(formData);
   const [changedFields, setChangedFields] = useState({});
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   // Fetch profile data from the backend when component mounts
   useEffect(() => {

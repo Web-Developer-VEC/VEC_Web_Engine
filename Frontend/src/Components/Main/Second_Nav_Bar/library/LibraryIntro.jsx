@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import { useState,useEffect } from "react";
 import React from "react";
 import {motion} from "framer-motion";
@@ -5,11 +6,6 @@ import LoadComp from "../../LoadComp";
 
 const LibraryIntro = ({about}) => {
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
   
   function parse(cnt) {
         let lis = [];

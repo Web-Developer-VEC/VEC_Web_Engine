@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import "./NCCACarousel.css"; // Import the CSS file
 import LoadComp from "../../../LoadComp"
@@ -6,12 +7,6 @@ const NCCACarousel = ({data1}) => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const [isAutoPlay, setIsAutoPlay] = useState(true);
     // const [data1 , setdata1] = useState(null)
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
     useEffect(() => {
         if (isAutoPlay) {
             const interval = setInterval(() => {

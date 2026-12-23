@@ -1,15 +1,10 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import "./NSSCarousel.css"; // Import the CSS file
 
 const NSSCarousel = ({ data }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const images = data?.image_path || [];
   const titles = data?.title || [];

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState, useRef } from "react";
 import Slider from "react-slick";
 import Banner from "../../Banner";
@@ -11,12 +12,6 @@ import "swiper/css/navigation";
 import LoadComp from "../../LoadComp";
 import { useNavigate } from "react-router";
 
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const YRC = ({toggle,theme}) => {
   // const [yrcEvent, setYrcEvent] = useState(null);
@@ -70,7 +65,7 @@ const YRC = ({toggle,theme}) => {
   return (
     <div>
         <Banner
-          backgroundImage="./Banners/YRC.webp"
+          backgroundImage="/Banners/YRC.webp"
           headerText="Youth Red Cross (YRC)"
           subHeaderText="Fostering excellence in social service and community well-being."
           toggle={toggle} theme={theme}
@@ -107,12 +102,6 @@ const YRC = ({toggle,theme}) => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const [isAutoPlay, setIsAutoPlay] = useState(true);
     const intervalRef = useRef(null);
-
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
 
     // Auto slide effect
     useEffect(() => {
@@ -316,12 +305,6 @@ const YRC = ({toggle,theme}) => {
   };
 
   function YRCCoord({ data }) {
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
     let stud = [];
     let coor = null;
 

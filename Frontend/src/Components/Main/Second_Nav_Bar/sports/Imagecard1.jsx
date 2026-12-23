@@ -1,11 +1,6 @@
+import UrlParser from "../../../../mediaUrl";
 import React from "react";
 import styles from "../../Top_Nav_Bar/Academics/sections/Faculties.module.css";
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const ImageCard = ({ name, photo, Designation , qualification , firstTile }) => (
 

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React from "react";
 import {motion} from "framer-motion";
 import {Tilt} from "react-tilt";
@@ -13,11 +14,6 @@ import { Object3D } from "three";
 
 const LibrarySections = ({data, lib}) => {
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
     
 
     function LIBFea({data}) {

@@ -1,13 +1,8 @@
+import UrlParser from "../../../../mediaUrl";
 import React from "react";
 import "./SportsInfra.css";
 
 const SportsInfra = ({ data }) => {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   if (!Array.isArray(data) || data.length === 0) {
     return <div className="text-center py-10">No infrastructure data available.</div>;
   }

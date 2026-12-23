@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from 'react';
 import { Search, X, FileText } from 'lucide-react';
 import './SuperiorRequest.css';
@@ -397,11 +398,7 @@ function DetailModal({ record, onClose, onAccept, onDecline, isMedical, setIsMed
     "others": "Other"
   };
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
   
   return(
     <div className="AR-modal-overlay" onClick={handleOverlayClick}> {/* Overlay click handler for main modal */}

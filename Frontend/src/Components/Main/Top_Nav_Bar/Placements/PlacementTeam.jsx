@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from 'react';
 import axios from "axios";
 import './PlacementTeam.css';
@@ -8,11 +9,7 @@ import { useNavigate } from "react-router";
 
 function PersonDetail({ person, isImageLeft }) {
   
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
   
   return (
     <div className={`person-detail ${isImageLeft ? 'left' : 'right'} dark:bg-drkts`}>
@@ -28,11 +25,7 @@ function PersonDetail({ person, isImageLeft }) {
 
 function PersonMemberDetail({ person, isImageLeft }) {
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
   
   return (
     <div className={`person-detail ${isImageLeft ? 'left' : 'right'} dark:bg-drkts`}>
@@ -100,7 +93,7 @@ if (!isOnline) {
 
     <>
     <Banner toggle={toggle} theme={theme}
-    backgroundImage="./Banners/placementbanner.webp"
+    backgroundImage="/Banners/placementbanner.webp"
     headerText="Placement Team"
     subHeaderText="Connecting talent with opportunity through strategic partnerships and career support services."
 />

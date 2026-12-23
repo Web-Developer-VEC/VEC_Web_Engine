@@ -58,7 +58,7 @@ if (!isOnline) {
       <Banner
         theme={theme}
         toggle={toggle}
-        backgroundImage="./Banners/placementbanner.webp"
+        backgroundImage="/Banners/placementbanner.webp"
         headerText="Placement Department"
         subHeaderText="Empowering students’ career success by connecting talent with industry leaders and opportunities."
       />

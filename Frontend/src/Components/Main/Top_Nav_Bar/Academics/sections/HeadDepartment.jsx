@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import { FaBook, FaLinkedin, FaOrcid } from 'react-icons/fa';
 import { FaGoogleScholar, FaResearchgate } from "react-icons/fa6";
 import { SiPublons } from "react-icons/si";
@@ -6,12 +7,6 @@ import styles from '../HeadDepartment.module.css';
 
 
 const HeadDepartment = ({ data }) => {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const hod_details = data?.find((item) => item.category === "hod_details")?.content || [];
 
   const {

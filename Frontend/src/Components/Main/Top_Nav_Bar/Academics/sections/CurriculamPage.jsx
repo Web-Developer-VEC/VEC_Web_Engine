@@ -1,3 +1,4 @@
+import mediaUrl from "../../../../../mediaUrl";
 import React, { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEye } from "@fortawesome/free-solid-svg-icons";
@@ -10,13 +11,7 @@ const CurriculumPage = ({ data }) => {
   const curriculum =
     data?.find((item) => item.category === "curriculum")?.content || [];
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    if (!path) return "#";
-    return path.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
+  const UrlParser = (path) => mediaUrl(path) || "#";
   const handleViewClick = (pdfUrl) => {
     if (pdfUrl) {
       window.open(UrlParser(pdfUrl), "_blank", "noopener,noreferrer");

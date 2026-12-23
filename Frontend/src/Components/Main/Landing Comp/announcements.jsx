@@ -1,3 +1,4 @@
+import UrlParser from "../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import "./announcements.css";
 import img1 from "../../Assets/hostel.png";
@@ -10,12 +11,7 @@ const Announcements1 = ({ anno, spc }) => {
     const content = spc[0]?.list_of_contents || [];
     const links = spc[0]?.list_of_links || [];
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
     
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
     const ITEMS_PER_PAGE = 4;
     const PAGE_SIZE = ITEMS_PER_PAGE * 2;
 

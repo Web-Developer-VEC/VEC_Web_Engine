@@ -117,7 +117,7 @@ const ImgSld = ({load, toggle, theme, lst, ph, email}) => {
                     className='min-h-[50vmax] w-full bg-center fixed -top-12 z-10'
                     autoPlay loop muted ref={videoRef} id='BgVid'
                     playsInline>
-                    <source src={"./Banners/Vid_banner/Landing_page_draft.mp4"} type='video/mp4'/>
+                    <source src={"/Banners/Vid_banner/Landing_page_draft.mp4"} type='video/mp4'/>
                 </video>
                 <div className="absolute flex gap-3 z-[50] bottom-[50%] md:bottom-[60%] tabland:bottom-[10%] lg:bottom-[35%] xl:bottom-[50%] left-0 mb-3 ml-3 md:w-[550px] pointer-events-auto "
                     ref={containerRef}

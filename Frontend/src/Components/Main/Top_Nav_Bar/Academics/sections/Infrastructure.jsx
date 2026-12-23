@@ -1,16 +1,9 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useState } from "react";
 import "./infrastructure.css";
 import LoadComp from "../../../LoadComp";
 
 const Infrastructure = ({ data }) => {
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    if (!path) return "";
-    if (path.startsWith("http")) return path;
-    return `${BASE_URL}${path}`;
-  };
 
   const [selectedCard, setSelectedCard] = useState(null);
   const infrastructure_images = data?.find((item) => item.category === "infrastructure_images")?.content || [];

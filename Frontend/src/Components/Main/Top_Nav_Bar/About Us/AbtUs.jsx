@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from 'react';
 import { FaLink } from 'react-icons/fa';
 import Banner from '../../Banner';
@@ -68,11 +69,6 @@ const AbtUs = ({ theme, toggle }) => {
     const secSub = "An Autonomous Institution";
     const secCnt = "We stand for innovation, with our diverse community of scholars and engineers dedicated to making a positive impact at local, national, and global levels.";
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
     const closeModal = () => setSelectedPdf(null);
 
     return (
@@ -80,7 +76,7 @@ const AbtUs = ({ theme, toggle }) => {
             <Banner
                 toggle={toggle}
                 theme={theme}
-                backgroundImage="./Banners/aboutvec.webp"
+                backgroundImage="/Banners/aboutvec.webp"
                 headerText="About VEC"
                 subHeaderText="A center for academic excellence and innovation, nurturing minds to create a brighter future through education and empowerment."
             />

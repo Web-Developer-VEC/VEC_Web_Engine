@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import LoadComp from "../../LoadComp";
 import { useNavigate } from "react-router-dom";
@@ -7,12 +8,6 @@ const RankHonder = () => {
   const [activeCategory, setActiveCategory] = useState(null);
   const [rankholderData, setRankHolderData] = useState(null);
   const navigate = useNavigate();
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchData = async () => {
