@@ -60,7 +60,7 @@ if (!isOnline) {
   return (
     <>
     <Banner toggle={toggle} theme={theme}
-      backgroundImage="./Banners/admissionbanner.webp"
+      backgroundImage="/Banners/admissionbanner.webp"
       headerText="ME Admission"
       subHeaderText="Shaping future engineers through advanced learning, research, and transformative opportunities."
     />

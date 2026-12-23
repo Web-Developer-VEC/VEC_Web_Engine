@@ -162,7 +162,7 @@ const GrievanceForm = ({ theme, toggle }) => {
         <Banner
           toggle={toggle}
           theme={theme}
-          backgroundImage="./Banners/Grievances_Banner.webp"
+          backgroundImage="/Banners/Grievances_Banner.webp"
           headerText="Help Desk"
           subHeaderText="Raise your concerns here"
         />

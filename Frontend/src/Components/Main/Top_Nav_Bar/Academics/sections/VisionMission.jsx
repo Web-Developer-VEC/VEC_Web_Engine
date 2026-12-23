@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./VisionMission.css";
@@ -7,12 +8,6 @@ const VisionMission = ({ data }) => {
 
   console.log(data);
   
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   if(!data) return <div className={"h-screen flex items-center justify-center md:mt-[15%] md:block"}>
     <LoadComp />
   </div>

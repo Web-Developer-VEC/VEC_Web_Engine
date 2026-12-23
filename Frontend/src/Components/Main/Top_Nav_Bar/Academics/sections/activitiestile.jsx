@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -15,12 +16,6 @@ import "./activitiestile.css";
 import LoadComp from "../../../LoadComp";
 
 const Activitiestile = ({ data }) => {
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const actionIcons = {
     "Guest Lecture": faChalkboardTeacher,

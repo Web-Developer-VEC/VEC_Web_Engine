@@ -1,3 +1,4 @@
+import UrlParser from "../../../mediaUrl";
 import { ChevronDownIcon } from '@heroicons/react/24/solid';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Naac from '../../Assets/1723802229711.png';
@@ -40,12 +41,6 @@ const Head = () => {
 
         fetchData();
     }, [])
-
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
 
     // const [scroll, setScroll] = useState(0)
     // const [hdr, setHdr] = useState("")

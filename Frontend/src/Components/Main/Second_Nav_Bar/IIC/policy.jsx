@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import { useState } from "react";
 import LoadComp from "../../LoadComp";
 
@@ -6,12 +7,6 @@ export default function IicFacPolicy({ data }) {
         const openPdf = (category, year) => {
         setSelectedAction({category, year})
     }
-        const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
 
     const policyArray = Array.isArray(data) ? 
         data?.map((name, index) => ({

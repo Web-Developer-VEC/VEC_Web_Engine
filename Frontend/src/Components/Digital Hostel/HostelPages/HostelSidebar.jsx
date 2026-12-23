@@ -1,3 +1,4 @@
+import mediaUrl from "../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import { ClipboardCheck, Users, FileText, BarChart3, User, Clock, PenSquare, Phone, ScrollText, BookOpen, BookOpenCheck, DoorOpen } from "lucide-react";
 import { CiLogout } from "react-icons/ci";
@@ -157,7 +158,7 @@ const yearLabel = primaryYearArray.length === 1 ? "year" : "years";
       <div className="warden-sidebar-top">
         <div className="warden-photo-container">
           <img
-            src={wardenSlidebar?.image_path}
+            src={mediaUrl(wardenSlidebar?.image_path)}
             alt={wardenSlidebar?.name}
             className="warden-photo"
             style={{ color: "white" }}
@@ -211,7 +212,7 @@ const yearLabel = primaryYearArray.length === 1 ? "year" : "years";
           <div className="warden-profile-popup">
             <div className="warden-profile-header">
               <img
-                src={wardenSlidebar?.image_path || "https://via.placeholder.com/150"}
+                src={mediaUrl(wardenSlidebar?.image_path) || "/placeholder.webp"}
                 alt={wardenSlidebar?.name}
                 className="warden-photo"
               />

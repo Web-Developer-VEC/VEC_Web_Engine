@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import { useEffect, useState } from "react";
 import "./warden.css";
 import axios from "axios";
@@ -8,11 +9,6 @@ export default function Warden({ hostelData}) {
   const [chiefDeputy, setChiefDeputy] = useState(null);
   const [boysWardens, setBoysWardens] = useState([]);
   const [girlsWardens, setGirlsWardens] = useState([]);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     if (hostelData?.length > 0) {

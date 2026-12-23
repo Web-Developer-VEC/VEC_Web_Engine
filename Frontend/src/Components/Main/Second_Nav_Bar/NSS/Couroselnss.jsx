@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useRef, useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
@@ -9,12 +10,6 @@ import LoadComp from "../../LoadComp"
 
 const CarouselNSS = ({ data }) => {
   const swiperRef = useRef(null);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     if (swiperRef.current) {

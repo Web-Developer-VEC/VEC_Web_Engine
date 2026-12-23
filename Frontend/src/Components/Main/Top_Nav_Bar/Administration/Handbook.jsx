@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBook } from "@fortawesome/free-solid-svg-icons";
@@ -6,12 +7,6 @@ import axios from "axios";
 import "./Handbook.css";
 import LoadComp from "../../LoadComp";
 import { useNavigate } from "react-router";
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const HandbookButton = ({ year, pdfspath, onOpen }) => (
   <button
@@ -85,7 +80,7 @@ const Handbook = ({ theme, toggle }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/administrationbanner.webp"
+        backgroundImage="/Banners/administrationbanner.webp"
         headerText="Handbook"
         subHeaderText="Comprehensive manual for students and staff"
       />

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React from 'react';
 import axios from "axios";
 import { 
@@ -43,12 +44,6 @@ const SocialIcon = ({ icon: Icon, label, bgColor, url }) => (
 );
 
 const ProfileSection = ({data}) => {
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const getNumber = (value) => value ? Number(value) : 0;
 

@@ -132,7 +132,7 @@ const Incub = ( {toggle, theme}) => {
         <>
             <Banner
                 toggle={toggle} theme={theme}
-                backgroundImage="./Banners/IIC.webp"
+                backgroundImage="/Banners/IIC.webp"
                 headerText="incubation cell"
                 subHeaderText="Innovation & Incubation Center"
             />

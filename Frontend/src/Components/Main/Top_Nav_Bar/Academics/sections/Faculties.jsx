@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import styles from "./Faculties.module.css";
 import ImageCard from "./ImageCard";
 import LoadComp from "../../../LoadComp";
@@ -10,12 +11,7 @@ const Faculties = ({ data }) => {
   </div>
   }
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const hod_details = data?.find((item) => item.category === "head_of_department")?.members || [];
   const teaching_staff_details = data?.find((item) => item.category === "teaching_staff")?.members || [];
   const non_teaching_staff_details = data?.find((item) => item.category === "non_teaching_staff")?.members || [];

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./UgAdmission.css";
@@ -17,12 +18,6 @@ const UgAdmission = ({ theme, toggle }) => {
   const year = ugData?.year;
   const BE_Government = ugData?.BE_Government || {};
   const BE_Management = ugData?.BE_Management || {};
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchData = async () => {
@@ -117,7 +112,7 @@ const UgAdmission = ({ theme, toggle }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/admissionbanner.webp"
+        backgroundImage="/Banners/admissionbanner.webp"
         headerText="UG Admission"
         subHeaderText="Empowering the next generation of leaders through access to world-class education and opportunities."
       />

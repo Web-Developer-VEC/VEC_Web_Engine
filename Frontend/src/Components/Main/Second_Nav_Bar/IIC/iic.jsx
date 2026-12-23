@@ -245,7 +245,7 @@ const Iic = ({toggle, theme}) => {
     return (
       <div className="nirf-page">
           <Banner toggle={toggle} theme={theme}
-              backgroundImage="./Banners/IIC.webp"            
+              backgroundImage="/Banners/IIC.webp"
               headerText="IIC"
               subHeaderText="Instituition's Innovation Council"
           />

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import Banner from "../../Banner";
@@ -9,12 +10,6 @@ const Acadamiccal = ({ toggle, theme }) => {
 
   const [isOnline, setIsOnline] = useState(navigator.onLine);
   const [academicCal, setAcademicData] = useState(null);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchData = async () => {
@@ -61,7 +56,7 @@ const Acadamiccal = ({ toggle, theme }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/academicsbanner.webp"
+        backgroundImage="/Banners/academicsbanner.webp"
         headerText="ACADEMIC CALENDAR"
         subHeaderText="Ensuring academic clarity and structured timelines for efficient learning."
       />

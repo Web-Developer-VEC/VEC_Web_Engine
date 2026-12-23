@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./policy.css";
@@ -7,12 +8,6 @@ import { useNavigate } from "react-router-dom";
 export default function Policies({ theme, toggle }) {               
   const [policies, setPolicies] = useState(null);
   const navigate = useNavigate();
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-    const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
     const handlePdfClick = (name) => {
     if (!name?.pdf_path || name.pdf_path.trim() === "") return;
 
@@ -45,7 +40,7 @@ export default function Policies({ theme, toggle }) {
 
             <>
             <Banner theme={theme} toggle={toggle}
-                    backgroundImage="./Banners/researchbanner.webp"
+                    backgroundImage="/Banners/researchbanner.webp"
                     headerText="Academic Research"
                     subHeaderText="Enrich Your Knowledge"
             />

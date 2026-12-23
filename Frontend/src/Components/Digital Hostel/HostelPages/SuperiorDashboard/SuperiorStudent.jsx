@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useRef, useState } from 'react';
 import { ChevronDown, ChevronUp, Download, Edit2, Filter, Footprints, Home, Save, Search, Trash2} from 'lucide-react';
 import './SuperiorStudent.css';
@@ -11,12 +12,7 @@ function StudentTile({ student, onSave ,onDelete, format}) {
   const [isEditing, setIsEditing] = useState(false);
   const [editedStudent, setEditedStudent] = useState(student);
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   
   useEffect(() => {
     setEditedStudent(student);

@@ -1,3 +1,4 @@
+import UrlParser from "../../../mediaUrl";
 import { useEffect, useState, useRef, useCallback } from "react";
 import "./NotifyCards.css";
 
@@ -21,12 +22,6 @@ const NotifyCard = ({ onClose = () => {}, data = [] }) => {
   }, [data]);
 
   const showArrows = slides.length > 1;
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     if (!slides.length) return;

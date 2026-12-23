@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import { useNavigate } from 'react-router-dom';
 import axios from "axios";
@@ -10,12 +11,6 @@ const Dean = ({ theme, toggle }) => {
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
   const [isOnline, setIsOnline] = useState(navigator.onLine);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchData = async () => {
@@ -63,7 +58,7 @@ const Dean = ({ theme, toggle }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/administrationbanner.webp"
+        backgroundImage="/Banners/administrationbanner.webp"
         headerText="Deans & Associate Deans"
         subHeaderText="Shaping the future through leadership, collaboration, and academic excellence."
       />

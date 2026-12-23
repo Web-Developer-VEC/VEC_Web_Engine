@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import LoadComp from "../../LoadComp";
 
@@ -7,11 +8,6 @@ const WinnerSlider = ({ data }) => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
   
 useEffect(() => {
   if (isHovered || !data?.length) return;

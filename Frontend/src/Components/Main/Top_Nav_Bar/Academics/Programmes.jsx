@@ -58,7 +58,7 @@ const Programmes = ({toggle, theme}) => {
     return (
         <>
         <Banner toggle={toggle} theme={theme}
-            backgroundImage="./Banners/academicsbanner.webp"
+            backgroundImage="/Banners/academicsbanner.webp"
             headerText="Programmes"
             subHeaderText="Explore our diverse range of undergraduate and postgraduate programs designed for academic excellence and industry relevance."
         />

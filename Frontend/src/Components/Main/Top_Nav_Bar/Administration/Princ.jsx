@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from 'react';
 import Banner from '../../Banner';
 import LoadComp from '../../LoadComp';
@@ -15,11 +16,6 @@ const Princ = ({theme, toggle}) => {
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -77,7 +73,7 @@ const Princ = ({theme, toggle}) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/administrationbanner.webp"
+        backgroundImage="/Banners/administrationbanner.webp"
         headerText="Principal's Desk"
         subHeaderText="Leading with vision and commitment to excellence in education and innovation."
       />

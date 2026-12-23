@@ -1,3 +1,4 @@
+import UrlParser from "../../../mediaUrl";
 import React, { useState, useEffect, useRef } from "react";
 import axios from "axios";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -5,8 +6,6 @@ import { animate, motion, useAnimationFrame, useMotionValue, useTransform } from
 import "./Events.css";
 
 function EventBox({ event, onMouseEnter, onMouseLeave }) {
-
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
 
     const formatShortDate = (date) => {
         if (!date) return "";
@@ -18,10 +17,6 @@ function EventBox({ event, onMouseEnter, onMouseLeave }) {
             month: "short"
         }).toUpperCase();
     };
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
     return (
         <motion.div
             className="caro-item text-lg"

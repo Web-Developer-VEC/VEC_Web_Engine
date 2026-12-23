@@ -119,7 +119,7 @@ if (!isOnline) {
   return (
     <>
       <Banner toggle={toggle} theme={theme}
-        backgroundImage="./Banners/examsbanner.webp"
+        backgroundImage="/Banners/examsbanner.webp"
         headerText="Course & Syllabus"
         subHeaderText="Empowering students through structured learning and academic excellence"
       />

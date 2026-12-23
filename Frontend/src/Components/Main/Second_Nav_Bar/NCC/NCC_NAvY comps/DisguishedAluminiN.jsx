@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useState, useEffect } from "react";
 import axios from "axios";
 import LoadComp from "../../../LoadComp";
@@ -6,12 +7,6 @@ const AlumniSlider1 = ({data}) => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
   const [awardData, setAwardData] = useState([]);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   // Auto-slide functionality
   useEffect(() => {

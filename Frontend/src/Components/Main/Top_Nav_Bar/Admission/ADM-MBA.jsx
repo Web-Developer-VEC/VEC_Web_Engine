@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./ADM-MBA.css";
@@ -54,12 +55,6 @@ const MBA = ({ theme, toggle }) => {
     );
   }
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const mba = mbaData?.MBA || {};
   const year = mbaData?.year;
   const MBA_Government = mbaData?.MBA_Government || {};
@@ -74,7 +69,7 @@ const MBA = ({ theme, toggle }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/admissionbanner.webp"
+        backgroundImage="/Banners/admissionbanner.webp"
         headerText="MBA Admission"
         subHeaderText="Empowering future business leaders through strategic thinking, innovation, and global opportunities."
       />

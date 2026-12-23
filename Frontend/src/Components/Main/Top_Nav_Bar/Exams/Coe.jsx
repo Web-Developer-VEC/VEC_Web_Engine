@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import Banner from "../../Banner";
 import axios from "axios";
@@ -6,12 +7,6 @@ import { useNavigate } from "react-router";
 const Coe = ({ toggle, theme }) => {
   const [coeData, setCoeData] = useState(null);
   const navigate = useNavigate();
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchData = async () => {
@@ -39,7 +34,7 @@ const Coe = ({ toggle, theme }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/examsbanner.webp"
+        backgroundImage="/Banners/examsbanner.webp"
         headerText="office of controller of examinations"
         subHeaderText="COE"
       />

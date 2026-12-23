@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import { X, Edit, Power, Trash2 } from 'lucide-react';
 import './WardenProfile.css';
@@ -28,12 +29,7 @@ const WardenProfile = () => {
     joinedDate: "",
   });
   
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   // const yearToAlphabet = {
   //   '1': 'First Year',
   //   '2': 'Second Year',

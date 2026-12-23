@@ -24,7 +24,7 @@
     "docx": "^9.6.0",
     "docx-pdf": "^0.0.1",
     "dotenv": "^16.6.1",
-    "express": "^4.21.2",
+    "express": "^5.3.0",
     "express-mongo-sanitize": "^2.2.0",
     "express-rate-limit": "^6.11.2",
     "express-session": "^1.18.1",
@@ -53,5 +53,8 @@
   "devDependencies": {
     "concurrently": "^9.2.0",
     "nodemon": "^3.1.10"
+  },
+  "engines": {
+    "node": "^26.15.1"
   }
 }

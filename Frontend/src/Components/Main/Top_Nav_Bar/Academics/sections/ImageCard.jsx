@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import React, { useState } from "react";
 import {useNavigate} from 'react-router-dom';
 import { SiPublons } from "react-icons/si";
@@ -8,12 +9,7 @@ import { FaGoogleScholar } from "react-icons/fa6";
 
 
 function ImageCard ({ name, photo, Designation, Scholar, Research, Orchid, Publon, Scopus, Linkedin, firstTile ,uid, profile, isViewmore}) {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const navigate = useNavigate()
   return  (
     <>

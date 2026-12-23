@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useState, useEffect, useRef } from "react";
 import Scanner from "react-qr-barcode-scanner";
 import { X, Printer, MapPin, Phone } from 'lucide-react';
@@ -16,12 +17,7 @@ export default function SecurityCheckout() {
   const [isOpen, setIsOpen] = useState(false);
   const modalRef = useRef(null);
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
   
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   const navigate = useNavigate();
 
   const handleLogout = async ()=>{

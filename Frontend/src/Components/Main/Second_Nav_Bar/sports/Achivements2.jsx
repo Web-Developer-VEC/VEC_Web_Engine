@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useRef, useState } from "react";
 import "slick-carousel/slick/slick.scss";
 import "slick-carousel/slick/slick-theme.scss";
@@ -31,12 +32,6 @@ const Achievements1 = ({ data }) => {
   const activeYearData = isYearGrouped
     ? data?.find((item) => item.year === selectedYear)?.content || []
     : data || [];
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const settings = {
     dots: true,

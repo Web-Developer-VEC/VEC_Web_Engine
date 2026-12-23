@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import styles from "./collegevisionmission.module.css";
 import { Eye, Target } from "lucide-react";
@@ -48,14 +49,6 @@ const Collegevisionmission = ({ theme, toggle }) => {
     );
   }
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL || "";
-
-  const UrlParser = (path) => {
-    if (!path) return "";
-    if (path.startsWith("http")) return path;
-    return BASE_URL ? `${BASE_URL.replace(/\/$/, "")}${path}` : path;
-  };
-
   const visionToBullets = (vision) => {
     if (!vision) return [];
     if (Array.isArray(vision)) return vision.map((v) => v.trim()).filter(Boolean);
@@ -68,7 +61,7 @@ const Collegevisionmission = ({ theme, toggle }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/aboutvec.webp"
+        backgroundImage="/Banners/aboutvec.webp"
         headerText="Vision & Mission"
         subHeaderText="Empowering a better tomorrow through innovation and integrity"
       />

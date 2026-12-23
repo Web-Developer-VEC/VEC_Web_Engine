@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useRef, useState } from "react";
 import axios from "axios";
 import { faEye } from "@fortawesome/free-solid-svg-icons";
@@ -15,12 +16,6 @@ const Forms = ({ theme, toggle }) => {
   const [isOnline, setIsOnline] = useState(navigator.onLine);
   const [errorMsg, setErrorMsg] = useState(null);
   const navigate = useNavigate();
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   // ✅ Fetch API Data
   useEffect(() => {
@@ -145,7 +140,7 @@ const Forms = ({ theme, toggle }) => {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/examsbanner.webp"
+        backgroundImage="/Banners/examsbanner.webp"
         headerText="Downloads"
         subHeaderText="Streamlining processes with easy access to forms, empowering smooth academic and administrative workflows."
       />

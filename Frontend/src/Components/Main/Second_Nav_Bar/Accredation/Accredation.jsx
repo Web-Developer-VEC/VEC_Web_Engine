@@ -93,7 +93,7 @@ const Accredation = ({toggle,theme}) => {
 
    <Banner
         toggle={toggle} theme={theme}
-        backgroundImage="./Banners/Accreditations_Ranking.webp"
+        backgroundImage="/Banners/Accreditations_Ranking.webp"
         headerText="Accreditations & Ranking"
         subHeaderText="Accreditations"
     />

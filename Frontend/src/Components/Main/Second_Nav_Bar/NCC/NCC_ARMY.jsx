@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, {useEffect, useState} from "react";
 import "./NCC_ARMY.css";
 import NCCACarousel from "./NCC_ARMY comps/NCCACarousel";
@@ -208,11 +209,6 @@ const NCC_ARMY = ({ toggle, theme }) => {
       
     };
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
-    const UrlParser = (path) => {
-        return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-    };
-
     useEffect(()=>{
     const typeMatch = {
         "About NCC Army": "about",
@@ -290,7 +286,7 @@ const NCC_ARMY = ({ toggle, theme }) => {
         <Banner
           toggle={toggle}
           theme={theme}
-          backgroundImage="./Banners/Vid_banner/NCC_Army_Banner.mp4"
+          backgroundImage="/Banners/Vid_banner/NCC_Army_Banner.mp4"
           headerText="National Cadet Corps (Army)"
           subHeaderText="Fostering excellence in sports, fitness, and holistic development for students."
           isVideo={true}

@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 // Import necessary dependencies
 import React, { useEffect, useState } from "react";
 import axios from "axios";
@@ -76,12 +77,6 @@ const CardPage = ({theme, toggle}) => {
   const [isOnline, setIsOnline] = useState(navigator.onLine);
     const navigate = useNavigate();
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
-
   useEffect(() => {
     const fetchData = async () => {
       try {
@@ -129,7 +124,7 @@ const CardPage = ({theme, toggle}) => {
   return (
     <>
     <Banner toggle={toggle} theme={theme}
-      backgroundImage="./Banners/administrationbanner.webp"
+      backgroundImage="/Banners/administrationbanner.webp"
       headerText="Administrative Office"
       subHeaderText="Driving organizational excellence through strategic leadership and seamless coordination."
     />

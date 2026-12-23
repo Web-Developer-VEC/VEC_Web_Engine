@@ -1,3 +1,4 @@
+import UrlParser from "../../../../../mediaUrl";
 import {
   Github,
   Linkedin,
@@ -12,12 +13,6 @@ import axios from "axios";
 import EnquiryWeb from "./enquiryWeb";
 import { useNavigate } from "react-router";
 import { useLocation } from "react-router-dom";
-
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-const UrlParser = (path) => {
-  return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-};
 
 const SocialIcon = ({ type, url }) => {
   const getIcon = () => {
@@ -423,7 +418,7 @@ export default function Webteam({ toggle, theme }) {
       <Banner
         toggle={toggle}
         theme={theme}
-        backgroundImage="./Banners/Web_Team_Banner_Updated.webp"
+        backgroundImage="/Banners/Web_Team_Banner_Updated.webp"
         headerText="WebOps"
         subHeaderText="Meet Our Team"
       />

@@ -1,18 +1,9 @@
+import UrlParser from "../../../../mediaUrl";
 import { FaLink } from "react-icons/fa";
 import "./igauge.css";
 import LoadComp from "../../LoadComp";
 
 export default function IQGauge({ data }) {
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    let paths
-    if (typeof(path) == 'string') {
-      paths = path?.startsWith("http") ? path : `${BASE_URL}${path}`
-    }
-    return paths;
-  };
-
   if (!data && Array.isArray(data)) {
     return (
       <div className="h-screen flex items-center justify-center md:mt-[10%] md:block">

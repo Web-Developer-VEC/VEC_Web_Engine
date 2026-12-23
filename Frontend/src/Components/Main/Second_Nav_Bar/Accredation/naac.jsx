@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import "./naac.css";
 import Banner from "../../Banner";
@@ -8,12 +9,6 @@ import LoadComp from "../../LoadComp";
 const Naac = ({ data }) => {
   const [openSection, setOpenSection] = useState(null);
   const [isOnline, setIsOnline] = useState(navigator.onLine);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-    return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   const toggleSection = (index) => {
     setOpenSection(openSection === index ? null : index);

@@ -212,7 +212,9 @@ const DepartmentPage = ({ theme, toggle }) => {
       {/* Header */}
       <div className={`${styles.header} h-[20vh] md:h-[13vh] lg:h-[25vh]`}>
         <Toggle attr="absolute -top-2 md:top-12 lg:top-4 right-10 md:right-20 float-right z-[100000]" toggle={toggle} theme={theme} />
-        <img src={`/Banners/Dept_banner/${banner_details?.[0]?.dept_id}.webp`} alt="Department Header" className={styles.fullWidthImage} />
+        {banner_details[0]?.dept_id && (
+          <img src={`/Banners/Dept_banner/${banner_details?.[0]?.dept_id}.webp`} alt="Department Header" className={styles.fullWidthImage} />
+        )}
         <div className={styles.overlay}>
           <h1 className={styles.overlayText}>{banner_details?.[0]?.name}</h1>
         </div>

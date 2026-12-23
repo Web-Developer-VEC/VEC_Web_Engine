@@ -1,3 +1,4 @@
+import UrlParser from "../../../../mediaUrl";
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Gallery.css";
@@ -9,12 +10,6 @@ const Gallery = ({ toggle, theme}) => {
   const navigate = useNavigate();
 
   const [gallery, setGallery] = useState(null);
-
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
-
-  const UrlParser = (path) => {
-      return path?.startsWith("http") ? path : `${BASE_URL}${path}`;
-  };
 
   useEffect(() => {
     const fetchdata = async () => {
@@ -74,7 +69,7 @@ const Gallery = ({ toggle, theme}) => {
     {gallery ? (
       <>
           <Banner toggle={toggle} theme={theme}
-            backgroundImage="./Banners/Gallery.webp"            
+            backgroundImage="/Banners/Gallery.webp"
             headerText="Gallery"
             subHeaderText="Some pics of velammal Engineering Collage"
           />
