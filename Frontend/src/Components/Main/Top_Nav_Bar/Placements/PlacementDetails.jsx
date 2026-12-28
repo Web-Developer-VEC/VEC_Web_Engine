@@ -102,7 +102,7 @@ export const PlacementDetails = ({ theme, toggle }) => {
 
     {/* ⭐ Text positioned beside without affecting center */}
     <div className="placement-note">
-      ★ - Placement data has on 20 Dec 2025
+      ★ - Placement data has on 16th Nov 2026
     </div>
 
   </div>
